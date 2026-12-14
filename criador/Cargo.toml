@@ -1,0 +1,24 @@
+[package]
+name = "criador_cena"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+base64 = "0.23"
+bevy = "0.20.1"
+bevy_egui = "0.43.1"
+egui-phosphor = { version = "0.14", features = ["fill"] }
+half = "2"
+gltf = { version = "1", default-features = false, features = ["names", "utils"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+rfd = "0.18"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+tiny_http = "0.12"
+
+# O programa compila rápido, mas as bibliotecas (Bevy) rodam otimizadas mesmo no modo de teste.
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3

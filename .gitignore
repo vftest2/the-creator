@@ -1,0 +1,33 @@
+# Build
+criador/target*/
+*.log
+__pycache__/
+node_modules/
+
+# Local settings (created on first run)
+config.json
+config.json.bak-*
+
+# Caches and outputs
+cache-*/
+conversores/cache/
+saida-*/
+exportar-unreal/
+
+# Personal content: scenes, models, characters, downloaded asset packs
+cenas/
+meus-modelos/
+personagens-prontos/
+modelos/
+kits/
+exemplos-fotos/
+cenarios/
+PLANO.md
+
+# Local copies of other projects (not part of this repository)
+estudo/
+sand3d-main/
+sand3d-main.zip
+
+# Earlier local git history of criador/
+criador/.git-antigo/

@@ -1,0 +1,29 @@
+Criador de Cena 3D
+Copyright 2026 Vinicius Fidelis Aparicio
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes or derives from third-party work:
+
+Construct (https://github.com/rtmandreyev/construct)
+  Copyright (c) 2026 Artyom Andreyev. Apache License 2.0.
+  criador/src/formas.rs and criador/src/receita.rs are derived from it
+  (rewritten from Python to Rust and modified). Details, licence and the
+  original NOTICE are in criador/terceiros/construct/.
+
+sand3d 1.6.3 (https://github.com/Sandflow-ai/sand3d)
+  Copyright Sandflow. Apache License 2.0.
+  Unmodified copy in blender/vendor/sand3d, with its docs in
+  blender/vendor/sand3d-docs. Licence text: blender/vendor/sand3d-LICENSE.
+
+Crucible (https://github.com/codepawl/crucible)
+  Copyright (c) 2026 CodePawl. MIT License.
+  The vehicle driving maths in criador/src/conducao.rs and the splash idea in
+  criador/src/tempestade.rs follow its approach. Licence text:
+  licencas/crucible-MIT.txt.
+
+Phosphor Icons, through the egui-phosphor crate. MIT License.
+
+The picture in docs/ shows models from Polyfork (https://polyfork.dev),
+licensed CC BY 4.0. The models themselves are not included in this
+repository.

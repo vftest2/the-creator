@@ -1,0 +1,646 @@
+{
+  "_leia": "Poses dos personagens Polyfork (todos com o mesmo esqueleto de 31 ossos). Graus por osso, eixos do osso no repouso (pose em T): X = lado esquerdo do personagem, Y = para cima, Z = para a frente. Rotação X inclina para a frente (+); coxa -90 = joelho para a frente. 'loc' move o osso em metros (ex.: Hips para baixo ao sentar). Ossos que uma pose não cita voltam para 'repouso'. Vieram do poses.py do EP001 (THEIR RETURN); acrescente as suas.",
+  "repouso": {
+    "LeftArm": [
+      0.0,
+      0.0,
+      -78.0
+    ],
+    "RightArm": [
+      0.0,
+      0.0,
+      78.0
+    ],
+    "LeftForeArm": [
+      0.0,
+      -8.0,
+      0.0
+    ],
+    "RightForeArm": [
+      0.0,
+      8.0,
+      0.0
+    ]
+  },
+  "poses": {
+    "neutro": {
+      "ossos": {},
+      "categoria": "Básicas"
+    },
+    "braco_esq_baixo": {
+      "ossos": {
+        "LeftArm": [
+          0.0,
+          0.0,
+          -75.0
+        ],
+        "LeftForeArm": [
+          0.0,
+          0.0,
+          -5.0
+        ]
+      },
+      "categoria": "Básicas"
+    },
+    "braco_dir_baixo": {
+      "ossos": {
+        "RightArm": [
+          0.0,
+          0.0,
+          75.0
+        ],
+        "RightForeArm": [
+          0.0,
+          0.0,
+          5.0
+        ]
+      },
+      "categoria": "Básicas"
+    },
+    "mao_dada_kaio": {
+      "ossos": {
+        "LeftArm": [
+          0.0,
+          -5.0,
+          -76.0
+        ],
+        "LeftForeArm": [
+          0.0,
+          -12.0,
+          0.0
+        ]
+      },
+      "categoria": "Mãos"
+    },
+    "mao_dada_bia": {
+      "ossos": {
+        "RightArm": [
+          0.0,
+          0.0,
+          10.0
+        ],
+        "RightForeArm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "categoria": "Mãos"
+    },
+    "mao_puxando": {
+      "ossos": {
+        "LeftArm": [
+          0.0,
+          -25.0,
+          -30.0
+        ],
+        "LeftForeArm": [
+          0.0,
+          -20.0,
+          -10.0
+        ]
+      },
+      "categoria": "Mãos"
+    },
+    "mao_vazia_estendida": {
+      "ossos": {
+        "LeftArm": [
+          0.0,
+          -55.0,
+          -10.0
+        ],
+        "LeftForeArm": [
+          0.0,
+          -5.0,
+          0.0
+        ],
+        "Head": [
+          -5.0,
+          0.0,
+          0.0
+        ]
+      },
+      "categoria": "Mãos"
+    },
+    "sentado": {
+      "ossos": {
+        "LeftUpLeg": [
+          -88.0,
+          0.0,
+          0.0
+        ],
+        "RightUpLeg": [
+          -88.0,
+          0.0,
+          0.0
+        ],
+        "LeftLeg": [
+          85.0,
+          0.0,
+          0.0
+        ],
+        "RightLeg": [
+          85.0,
+          0.0,
+          0.0
+        ],
+        "LeftArm": [
+          0.0,
+          -40.0,
+          -70.0
+        ],
+        "RightArm": [
+          0.0,
+          40.0,
+          70.0
+        ],
+        "LeftForeArm": [
+          0.0,
+          -60.0,
+          0.0
+        ],
+        "RightForeArm": [
+          0.0,
+          60.0,
+          0.0
+        ]
+      },
+      "loc": {
+        "Hips": [
+          0.0,
+          -0.42,
+          0.05
+        ]
+      },
+      "categoria": "Sentado e chão"
+    },
+    "sentado_dormindo": {
+      "ossos": {
+        "LeftUpLeg": [
+          -88.0,
+          0.0,
+          0.0
+        ],
+        "RightUpLeg": [
+          -88.0,
+          0.0,
+          0.0
+        ],
+        "LeftLeg": [
+          85.0,
+          0.0,
+          0.0
+        ],
+        "RightLeg": [
+          85.0,
+          0.0,
+          0.0
+        ],
+        "Spine": [
+          12.0,
+          0.0,
+          0.0
+        ],
+        "Spine2": [
+          10.0,
+          0.0,
+          0.0
+        ],
+        "Head": [
+          28.0,
+          0.0,
+          8.0
+        ],
+        "LeftArm": [
+          0.0,
+          -55.0,
+          -72.0
+        ],
+        "RightArm": [
+          0.0,
+          55.0,
+          72.0
+        ],
+        "LeftForeArm": [
+          0.0,
+          -75.0,
+          0.0
+        ],
+        "RightForeArm": [
+          0.0,
+          75.0,
+          0.0
+        ]
+      },
+      "loc": {
+        "Hips": [
+          0.0,
+          -0.42,
+          0.05
+        ]
+      },
+      "categoria": "Sentado e chão"
+    },
+    "manivela": {
+      "ossos": {
+        "LeftUpLeg": [
+          -88.0,
+          0.0,
+          0.0
+        ],
+        "RightUpLeg": [
+          -88.0,
+          0.0,
+          0.0
+        ],
+        "LeftLeg": [
+          85.0,
+          0.0,
+          0.0
+        ],
+        "RightLeg": [
+          85.0,
+          0.0,
+          0.0
+        ],
+        "LeftArm": [
+          0.0,
+          -55.0,
+          -60.0
+        ],
+        "RightArm": [
+          0.0,
+          60.0,
+          55.0
+        ],
+        "LeftForeArm": [
+          0.0,
+          -70.0,
+          10.0
+        ],
+        "RightForeArm": [
+          0.0,
+          80.0,
+          -10.0
+        ]
+      },
+      "loc": {
+        "Hips": [
+          0.0,
+          -0.42,
+          0.05
+        ]
+      },
+      "categoria": "Ação"
+    },
+    "virando_galao": {
+      "ossos": {
+        "LeftUpLeg": [
+          -88.0,
+          0.0,
+          0.0
+        ],
+        "RightUpLeg": [
+          -88.0,
+          0.0,
+          0.0
+        ],
+        "LeftLeg": [
+          85.0,
+          0.0,
+          0.0
+        ],
+        "RightLeg": [
+          85.0,
+          0.0,
+          0.0
+        ],
+        "RightArm": [
+          0.0,
+          70.0,
+          -20.0
+        ],
+        "RightForeArm": [
+          0.0,
+          40.0,
+          -60.0
+        ],
+        "Head": [
+          -30.0,
+          0.0,
+          0.0
+        ]
+      },
+      "loc": {
+        "Hips": [
+          0.0,
+          -0.42,
+          0.05
+        ]
+      },
+      "categoria": "Ação"
+    },
+    "agachado": {
+      "ossos": {
+        "Hips": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "LeftUpLeg": [
+          -115.0,
+          0.0,
+          -8.0
+        ],
+        "RightUpLeg": [
+          -115.0,
+          0.0,
+          8.0
+        ],
+        "LeftLeg": [
+          130.0,
+          0.0,
+          0.0
+        ],
+        "RightLeg": [
+          130.0,
+          0.0,
+          0.0
+        ],
+        "LeftFoot": [
+          -15.0,
+          0.0,
+          0.0
+        ],
+        "RightFoot": [
+          -15.0,
+          0.0,
+          0.0
+        ],
+        "Spine": [
+          25.0,
+          0.0,
+          0.0
+        ],
+        "Spine2": [
+          15.0,
+          0.0,
+          0.0
+        ],
+        "LeftArm": [
+          0.0,
+          -60.0,
+          -55.0
+        ],
+        "RightArm": [
+          0.0,
+          60.0,
+          55.0
+        ],
+        "LeftForeArm": [
+          0.0,
+          -70.0,
+          0.0
+        ],
+        "RightForeArm": [
+          0.0,
+          70.0,
+          0.0
+        ],
+        "Head": [
+          -15.0,
+          0.0,
+          0.0
+        ]
+      },
+      "loc": {
+        "Hips": [
+          0.0,
+          -0.48,
+          0.0
+        ]
+      },
+      "categoria": "Sentado e chão"
+    },
+    "olhar_cima": {
+      "ossos": {
+        "Neck": [
+          -15.0,
+          0.0,
+          0.0
+        ],
+        "Head": [
+          -25.0,
+          0.0,
+          0.0
+        ]
+      },
+      "categoria": "Olhar e reação"
+    },
+    "olhar_braco": {
+      "ossos": {
+        "LeftArm": [
+          0.0,
+          -70.0,
+          -30.0
+        ],
+        "LeftForeArm": [
+          0.0,
+          -10.0,
+          0.0
+        ],
+        "Head": [
+          25.0,
+          0.0,
+          0.0
+        ],
+        "Neck": [
+          10.0,
+          0.0,
+          0.0
+        ]
+      },
+      "categoria": "Olhar e reação"
+    },
+    "mao_no_vidro": {
+      "ossos": {
+        "LeftArm": [
+          0.0,
+          -75.0,
+          -5.0
+        ],
+        "LeftForeArm": [
+          0.0,
+          -10.0,
+          5.0
+        ],
+        "LeftHand": [
+          0.0,
+          0.0,
+          80.0
+        ]
+      },
+      "categoria": "Mãos"
+    },
+    "braco_dir_frente": {
+      "ossos": {
+        "RightArm": [
+          0.0,
+          85.0,
+          5.0
+        ],
+        "RightForeArm": [
+          0.0,
+          5.0,
+          0.0
+        ]
+      },
+      "categoria": "Mãos"
+    },
+    "pegar_prateleira": {
+      "ossos": {
+        "RightArm": [
+          0.0,
+          80.0,
+          15.0
+        ],
+        "RightForeArm": [
+          0.0,
+          10.0,
+          0.0
+        ],
+        "LeftArm": [
+          0.0,
+          -60.0,
+          -40.0
+        ],
+        "Spine": [
+          8.0,
+          0.0,
+          0.0
+        ]
+      },
+      "categoria": "Mãos"
+    },
+    "puxar_capuz": {
+      "ossos": {
+        "LeftArm": [
+          0.0,
+          -30.0,
+          60.0
+        ],
+        "LeftForeArm": [
+          0.0,
+          -110.0,
+          0.0
+        ],
+        "RightArm": [
+          0.0,
+          30.0,
+          -60.0
+        ],
+        "RightForeArm": [
+          0.0,
+          110.0,
+          0.0
+        ]
+      },
+      "categoria": "Ação"
+    },
+    "capa_ombros": {
+      "ossos": {
+        "LeftArm": [
+          0.0,
+          -20.0,
+          40.0
+        ],
+        "LeftForeArm": [
+          0.0,
+          -100.0,
+          0.0
+        ],
+        "RightArm": [
+          0.0,
+          20.0,
+          -40.0
+        ],
+        "RightForeArm": [
+          0.0,
+          100.0,
+          0.0
+        ]
+      },
+      "categoria": "Ação"
+    },
+    "olhar_relogio": {
+      "ossos": {
+        "LeftArm": [
+          0.0,
+          -70.0,
+          -40.0
+        ],
+        "LeftForeArm": [
+          0.0,
+          -80.0,
+          0.0
+        ],
+        "Head": [
+          20.0,
+          15.0,
+          0.0
+        ]
+      },
+      "categoria": "Olhar e reação"
+    },
+    "empurrar_carrinho": {
+      "ossos": {
+        "LeftArm": [
+          0.0,
+          -75.0,
+          -25.0
+        ],
+        "RightArm": [
+          0.0,
+          75.0,
+          25.0
+        ],
+        "LeftForeArm": [
+          0.0,
+          -10.0,
+          0.0
+        ],
+        "RightForeArm": [
+          0.0,
+          10.0,
+          0.0
+        ],
+        "Spine": [
+          10.0,
+          0.0,
+          0.0
+        ]
+      },
+      "categoria": "Ação"
+    },
+    "grito": {
+      "ossos": {
+        "Face_Jaw": [
+          18.0,
+          0.0,
+          0.0
+        ],
+        "Face_BrowL": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Head": [
+          -8.0,
+          0.0,
+          0.0
+        ]
+      },
+      "categoria": "Olhar e reação"
+    }
+  }
+}

@@ -1,0 +1,122 @@
+# Criador de Cena 3D
+
+A desktop 3D scene builder where you and an AI assistant work on the same scene at the same time.
+
+You place pieces on a grid, the way you would in a house-building game. An AI assistant connected over
+[MCP](https://modelcontextprotocol.io) sees the same scene, places and moves pieces, poses characters, and takes
+photos of the result to check its own work. When the scene is ready, it goes to Blender for rendering or to
+Unreal Engine as a level.
+
+![One of the ready-made scenes, an alpine ski village built from Polyfork models](docs/cenario-exemplo.png)
+
+> The interface and the user guide are in Brazilian Portuguese. Help with an English translation is welcome.
+
+## Why
+
+Building a scene by writing coordinates in a script means nobody sees the result until the render, and an AI
+assistant writing that script works blind. Here the scene is one plain JSON file (`.cena`) that three sides read
+and write live: the person in the 3D window, the assistant through MCP, and Blender through a bridge add-on.
+
+## What it does
+
+- **Build**: catalogue with search and thumbnails, grid snapping, pieces that settle on the ground or on what is
+  below them, end-to-end snapping for walls and fences, stretch and repeat, groups, undo.
+- **Terrain and weather**: sculpting, roads, lakes, ground areas with grass and stones, wind, rain, storms, fog,
+  time of day and lights.
+- **Characters**: recolouring, proportions, attachments, a pose library, and face and movement kits.
+- **Direction**: shots with a brief, camera, actions along paths, vehicles that drive, speech, and video output
+  through ffmpeg.
+- **AI through MCP**: a local MCP server (HTTP, `127.0.0.1` only) with about 80 tools: read the project, search the
+  catalogue, place, move, snap, stretch, group, pose, set the camera, take a photo, save.
+- **Blender, both ways**: send the scene to Blender, bring a Blender scene back, or keep both in sync live.
+- **Unreal Engine**: export a scene as GLB models, a height map and a `cena.json`, with an importer script that
+  builds the level and the Landscape.
+- **Open most 3D formats**: GLB and glTF directly; FBX, OBJ, PLY, STL, USD, Alembic, `.blend` and `.skp` converted
+  by Blender; Blockbench `.bbmodel`; and Polyfork's procedural JavaScript models, run in a locked-down Node process.
+- **Model with AI**: the assistant writes a short [sand3d](https://github.com/Sandflow-ai/sand3d) program and
+  Blender turns it into a model.
+
+## Requirements
+
+| Needed for | Program |
+|---|---|
+| Running the program | A recent stable [Rust](https://rustup.rs) (developed with 1.99) |
+| Format conversion, sand3d modelling, rendering | [Blender](https://www.blender.org) 5.x |
+| Polyfork JavaScript models | [Node.js](https://nodejs.org) 24 or newer |
+| Video output and non-WAV speech audio | [ffmpeg](https://ffmpeg.org) |
+
+Only Rust is required to open the program and build a scene from GLB files. Development so far has been on
+Windows; other systems are untested.
+
+## Run
+
+```sh
+cd criador
+cargo run
+```
+
+The first build takes several minutes because it compiles Bevy.
+
+On first run the program writes `criador/config.json` with default folders inside this repository. Edit it to
+point at your Blender executable (`blender_exe`) and at your model folders. To keep data somewhere else, set the
+`CRIADOR_RAIZ` environment variable to that folder.
+
+### Models
+
+No 3D models are included. Two ways to get some:
+
+- Put your own GLB or glTF files in `meus-modelos/`. They appear in the **Meus** tab.
+- Download the free low-poly models from [Polyfork](https://polyfork.dev) (CC BY 4.0) into `modelos/polyfork/`,
+  with the catalogue index at `modelos/polyfork-catalog/catalog.json`.
+
+For the Polyfork JavaScript models, install the converter dependency once:
+
+```sh
+cd conversores
+npm install
+```
+
+## Connect an AI assistant
+
+With the program open, the top bar shows the MCP address, by default `http://127.0.0.1:7878/mcp`. For Claude Code:
+
+```sh
+claude mcp add --transport http criador-de-cena http://127.0.0.1:7878/mcp
+```
+
+Then ask for something like *"Build a small square with four benches around a fountain and show me a photo."*
+Any MCP client that speaks HTTP can connect. The server only accepts connections from the same computer.
+
+## Repository layout
+
+| Path | What it is |
+|---|---|
+| `criador/` | The program: Rust, [Bevy](https://bevyengine.org) and egui |
+| `blender/` | The Blender bridge (`criador_ponte.py`) and the bundled sand3d library |
+| `conversores/` | Node and Python converters for Polyfork models and kits |
+| `unreal/` | The Unreal Engine importer |
+| `poses.json` | The character pose library |
+| `LEIA-ME.md` | The full user guide (Portuguese) |
+| `CENARIOS.md` | How to assemble a place quickly; the assistant reads it through the `guia_cenarios` tool |
+
+## Status
+
+Early and changing quickly. The `.cena` format is versioned, but it may still change between versions. There is
+no automated test suite beyond a few unit tests, and no packaged release yet.
+
+Known limitation: a `.cena` file stores the full path of each model on the disk where it was made, so scenes do
+not yet open on another computer. For that reason the library of ready-made scenes is not in the repository.
+
+## Contributing
+
+Issues and pull requests are welcome, in English or Portuguese. Code identifiers and comments are in Portuguese;
+please keep to that inside existing files.
+
+## Licence
+
+Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+Parts derive from [Construct](https://github.com/rtmandreyev/construct) (Apache 2.0), and the repository bundles
+[sand3d](https://github.com/Sandflow-ai/sand3d) (Apache 2.0). The driving model follows
+[Crucible](https://github.com/codepawl/crucible) (MIT). The picture above shows
+[Polyfork](https://polyfork.dev) models (CC BY 4.0); the models themselves are not included.

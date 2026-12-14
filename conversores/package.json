@@ -1,0 +1,1 @@
+{"name":"criador-conversores","private":true,"type":"module","description":"Conversores do Criador de Cena 3D (modelos JS do Polyfork -> GLB)","dependencies":{"three":"0.180.0"}}

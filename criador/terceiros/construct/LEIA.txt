@@ -1,0 +1,10 @@
+Partes do Criador de Cena 3D derivadas do Construct (github.com/rtmandreyev/construct),
+Copyright (c) 2026 Artyom Andreyev, licença Apache 2.0 (LICENSE e NOTICE nesta pasta).
+
+Arquivos derivados, reescritos de Python para Rust e modificados:
+  criador/src/formas.rs   (de construct_hologram/shapes.py e archkit.py)
+  criador/src/receita.rs  (de construct_hologram/scene.py e export.py: conferência, cópias, materiais, GLB,
+                           articulações e movimentos como animações glTF)
+
+Mudanças: só as superfícies (sem as linhas do holograma); janelas e vãos como vidro; nomes e
+mensagens em português; acabamentos e "materials" dentro da receita; role, certainty e stage opcionais.
