@@ -246,7 +246,11 @@ impl Cena {
 impl Cena {
     pub fn ler(caminho: &std::path::Path) -> Result<Cena, String> {
         let texto = std::fs::read_to_string(caminho).map_err(|e| format!("não consegui ler {}: {e}", caminho.display()))?;
-        let cena: Cena = serde_json::from_str(&texto).map_err(|e| format!("o arquivo {} não é uma cena válida: {e}", caminho.display()))?;
+        let invalida = |e: serde_json::Error| format!("o arquivo {} não é uma cena válida: {e}", caminho.display());
+        // caminhos `{pasta}/...` viram as pastas deste computador (ver portatil.rs)
+        let mut v: serde_json::Value = serde_json::from_str(&texto).map_err(invalida)?;
+        crate::portatil::do_arquivo(&mut v, caminho.parent());
+        let cena: Cena = serde_json::from_value(v).map_err(invalida)?;
         Ok(cena)
     }
 
@@ -254,7 +258,10 @@ impl Cena {
         if let Some(pasta) = caminho.parent() {
             std::fs::create_dir_all(pasta).map_err(|e| e.to_string())?;
         }
-        let texto = serde_json::to_string_pretty(self).map_err(|e| e.to_string())?;
+        // sem o caminho do disco de quem salvou: abre em outro computador (ver portatil.rs)
+        let mut v = serde_json::to_value(self).map_err(|e| e.to_string())?;
+        crate::portatil::para_arquivo(&mut v, caminho.parent());
+        let texto = serde_json::to_string_pretty(&v).map_err(|e| e.to_string())?;
         // Grava num temporário e troca, para nunca deixar um arquivo pela metade.
         let tmp = caminho.with_extension("cena.tmp");
         std::fs::write(&tmp, texto).map_err(|e| e.to_string())?;

@@ -730,6 +730,60 @@ def matriz_da_peca(p):
     return Matrix.LocRotScale(Vector(p["pos"]), Euler([math.radians(a) for a in g], "XYZ"), s)
 
 
+_CHAVES_DE_ARQUIVO = ("arquivo", "corpo_original", "audio")
+
+
+def _expandir_caminhos(v, raizes):
+    """Troca `{pasta}/resto` pelo caminho completo, em todos os campos de arquivo da cena (ver portatil.rs)."""
+    if isinstance(v, dict):
+        for k, x in v.items():
+            if k in _CHAVES_DE_ARQUIVO and isinstance(x, str) and x.startswith("{") and "}" in x:
+                nome, resto = x[1:].split("}", 1)
+                pasta = raizes.get(nome)
+                if pasta:
+                    v[k] = os.path.normpath(os.path.join(pasta, *[p for p in resto.replace("\\", "/").split("/") if p]))
+            else:
+                _expandir_caminhos(x, raizes)
+    elif isinstance(v, list):
+        for x in v:
+            _expandir_caminhos(x, raizes)
+
+
+def _raizes_do_projeto(projeto):
+    """As pastas conhecidas (as mesmas do Criador, portatil.rs): do config.json do projeto, com padrões ao lado."""
+    r = {"projeto": projeto, "meus-modelos": os.path.join(projeto, "meus-modelos"),
+         "personagens": os.path.join(projeto, "personagens-prontos"), "cenarios": os.path.join(projeto, "cenarios"),
+         "cache-blender": os.path.join(projeto, "cache-blender"), "cache-conversoes": os.path.join(projeto, "cache-conversoes"),
+         "cenas": os.path.join(projeto, "cenas"), "render": os.path.join(projeto, "saida-render")}
+    for arq in (os.path.join(projeto, "criador", "config.json"), os.path.join(projeto, "config.json")):
+        try:
+            with open(arq, encoding="utf-8") as f:
+                c = json.load(f)
+        except (OSError, ValueError):
+            continue
+        for i, p in enumerate(c.get("pastas_meus_modelos") or []):
+            r["meus-modelos" if i == 0 else "meus-modelos-%d" % (i + 1)] = p
+        for nome, chave in (("polyfork", "pasta_polyfork"), ("kits", "pasta_kits"), ("personagens", "pasta_personagens_prontos"),
+                            ("cache-blender", "pasta_cache_blender"), ("cache-conversoes", "pasta_cache_conversoes"),
+                            ("cenarios", "pasta_cenarios"), ("cenas", "pasta_cenas"), ("render", "pasta_render")):
+            if c.get(chave):
+                r[nome] = c[chave]
+        break
+    return r
+
+
+def ler_cena(caminho):
+    """Lê um .cena. Os caminhos podem vir como `{meus-modelos}/x.glb` (cena portátil): a pasta de cada nome vem do
+    config.json deste projeto (o do Criador); `{cena}` é a pasta do próprio arquivo."""
+    with open(caminho, encoding="utf-8") as f:
+        cj = json.load(f)
+    cj.pop("raizes", None)
+    raizes = _raizes_do_projeto(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    raizes["cena"] = os.path.dirname(os.path.abspath(caminho))
+    _expandir_caminhos(cj, raizes)
+    return cj
+
+
 def importar(cena_json, sc, bib=None, com_planos=True):
     """Monta as peças do .cena na cena `sc`. Devolve um resumo."""
     bib = bib or carregar_poses()
@@ -4856,8 +4910,7 @@ def principal(argv):
                 raise RuntimeError("a saída é o próprio arquivo de entrada; escolha outro nome (o original nunca é sobrescrito)")
             if not entrada:
                 bpy.ops.wm.read_homefile(use_empty=True)
-            with open(op["cena"], encoding="utf-8") as f:
-                cj = json.load(f)
+            cj = ler_cena(op["cena"])
             nome_dest = op.get("cena-destino") if isinstance(op.get("cena-destino"), str) else None
             if nome_dest:
                 sc = bpy.data.scenes.get(nome_dest) or bpy.data.scenes.new(nome_dest)
@@ -5096,8 +5149,7 @@ class CRIADOR_OT_importar(bpy.types.Operator):
         return {"RUNNING_MODAL"}
 
     def execute(self, context):
-        with open(self.filepath, encoding="utf-8") as f:
-            cj = json.load(f)
+        cj = ler_cena(self.filepath)
         r = importar(cj, context.scene, poses_perto(self.filepath))
         context.scene["criador_arquivo"] = self.filepath
         self.report({"INFO"}, "Criador: %(atualizadas)d atualizadas, %(criadas)d criadas, %(instancias)d do catálogo, "
@@ -5119,8 +5171,7 @@ class CRIADOR_OT_reimportar(bpy.types.Operator):
 
     def execute(self, context):
         caminho = context.scene["criador_arquivo"]
-        with open(caminho, encoding="utf-8") as f:
-            cj = json.load(f)
+        cj = ler_cena(caminho)
         r = importar(cj, context.scene, poses_perto(caminho))
         self.report({"INFO"}, "Criador: %(atualizadas)d atualizadas, %(criadas)d criadas, %(instancias)d do catálogo" % r)
         return {"FINISHED"}

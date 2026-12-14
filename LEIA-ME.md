@@ -5,7 +5,14 @@ O plano completo está em [PLANO.md](PLANO.md).
 
 ## Abrir
 
-Na pasta `criador`, rode:
+**Sem compilar (Windows):** baixe o `CriadorDeCena3D-<versão>-windows-x64.zip` na aba **Releases** do GitHub,
+descompacte em qualquer pasta e dê dois cliques em `CriadorDeCena3D.exe`. Na primeira vez abre uma cópia da cena de
+exemplo **Vale do lago** (vale, lago, estrada de terra, cabana e acampamento, com um plano pronto para gravar). A outra
+cena de exemplo é `demo/cenas/rua-do-bairro.cena`. Os 53 modelos de demonstração (Polyfork, CC BY 4.0, créditos em
+`demo/CREDITOS.md`) vêm junto e o catálogo já abre com eles. Para os 3.251 modelos, baixe o pacote completo do
+Polyfork (veja o README). Para montar o zip: `powershell -ExecutionPolicy Bypass -File scripts\empacotar.ps1`.
+
+**Pelo código:** na pasta `criador`, rode:
 
 ```
 cargo run
@@ -567,6 +574,34 @@ do passo) e a pose por cima numa faixa "Criador_Pose". Em **Mandar para o Blende
 A IA usa `planos`, `criar_plano`, `editar_plano`, `camera_plano` (também foco e abertura), `efeitos_plano`
 (céu, exposição, fumaça, multidão), `acao`, `ver_plano`, `resumo_plano` e `conferir`;
 a `foto` sai em 9:16 quando o plano está aberto pela câmera, igual ao render.
+
+### Cenas portáteis (abrir em outro computador)
+
+O `.cena` não guarda o caminho do disco de quem fez a cena. Cada modelo, personagem, acessório, som e fala que está
+numa pasta conhecida vai como `{nome}/resto`, por exemplo `{meus-modelos}/terrenos/serra.glb` ou
+`{polyfork}/prop/tall-pine-tree.glb`. Ao abrir, cada nome vira a pasta DESTE computador, a do `config.json`:
+
+| nome | pasta (config.json) |
+|---|---|
+| `{projeto}` | a pasta do Criador de Cena 3D |
+| `{meus-modelos}` | `pastas_meus_modelos` (a primeira; as outras são `{meus-modelos-2}`...) |
+| `{polyfork}` | `pasta_polyfork` |
+| `{kits}` | `pasta_kits` |
+| `{personagens}` | `pasta_personagens_prontos` |
+| `{cache-blender}`, `{cache-conversoes}` | as pastas de cache |
+| `{cenarios}`, `{cenas}`, `{render}` | biblioteca de cenários, cenas e vídeos |
+| `{cena}` | a pasta do próprio `.cena` (ex.: sons guardados ao lado da cena) |
+
+Vale a pasta mais funda: um arquivo em `meus-modelos` vira `{meus-modelos}/...`, não `{projeto}/meus-modelos/...`.
+Arquivos fora dessas pastas continuam com o caminho completo.
+
+Cenas antigas, com `D:\...`, continuam abrindo. Se o arquivo não existe neste computador, o Criador procura a mesma
+pasta conhecida dentro do caminho (`...\meus-modelos\terrenos\x.glb`) e usa a daqui. Ao salvar de novo, a cena já
+fica portátil. Dentro do programa nada muda: só o arquivo `.cena`.
+
+O Blender lê o `.cena` direto (`criador_ponte.py`, função `ler_cena`) e acha as mesmas pastas no `config.json` do
+projeto. Para levar uma cena a outro computador, leve junto os modelos que ela usa: os seus ficam em `meus-modelos`,
+e os do Polyfork vêm do pacote Polyfork.
 
 ### Gravar o vídeo direto no Criador (sem o Blender)
 

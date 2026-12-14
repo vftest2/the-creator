@@ -93,9 +93,11 @@ impl Default for Config {
             }
             p.to_string_lossy().into_owned()
         };
+        // sem o pacote completo do Polyfork em modelos/, vale o pacote de demonstração que vem junto (demo/)
+        let completo = raiz.join("modelos").join("polyfork").is_dir();
         Config {
-            pasta_polyfork: em(&["modelos", "polyfork"]),
-            catalogo_polyfork: em(&["modelos", "polyfork-catalog", "catalog.json"]),
+            pasta_polyfork: if completo { em(&["modelos", "polyfork"]) } else { em(&["demo", "modelos"]) },
+            catalogo_polyfork: if completo { em(&["modelos", "polyfork-catalog", "catalog.json"]) } else { em(&["demo", "catalog.json"]) },
             pastas_meus_modelos: vec![em(&["meus-modelos"])],
             pasta_cenas: em(&["cenas"]),
             cena_inicial: String::new(),

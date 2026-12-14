@@ -1,0 +1,3735 @@
+{
+  "blender": {},
+  "eixos": "Blender: X direita, Y fundo, Z para cima; giro em graus",
+  "elenco": [],
+  "formato": "criador-cena",
+  "fps": 30.0,
+  "mundo": {
+    "chao": false,
+    "pecas": [
+      {
+        "arquivo": "{cena}/terrenos/terreno-bairro--5e0d101c-esculpido-ace8377a.glb",
+        "colecao": "Terreno",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "p1",
+        "modelo": "meus/terreno-bairro--5e0d101c",
+        "nome": "Bairro",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "terreno": {
+          "agua": null,
+          "alturas": "terreno-bairro--5e0d101c-55472f82.alturas",
+          "caminhos": [
+            {
+              "largura": 8.0,
+              "pontos": [
+                [
+                  -59.0,
+                  0.0
+                ],
+                [
+                  59.0,
+                  0.0
+                ]
+              ],
+              "tipo": "asfalto"
+            },
+            {
+              "largura": 7.0,
+              "pontos": [
+                [
+                  15.0,
+                  -4.0
+                ],
+                [
+                  15.0,
+                  -59.0
+                ]
+              ],
+              "tipo": "asfalto"
+            }
+          ],
+          "celula": 2.0,
+          "paleta": "verao",
+          "platos": [],
+          "relevo": 0.800000011920929,
+          "semente": 3,
+          "tamanho": [
+            120.0,
+            120.0
+          ],
+          "tipo": "planicie"
+        }
+      },
+      {
+        "arquivo": "{polyfork}/building/porch-front-cottage-620c29.glb",
+        "colecao": "Casas",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "p2",
+        "modelo": "porch-front-cottage-620c29",
+        "nome": "Casa 1",
+        "pos": [
+          -45.0,
+          14.0,
+          0.2750000059604645
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/curbside-mailbox-0e0736.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "p3",
+        "modelo": "curbside-mailbox-0e0736",
+        "nome": "Curbside Mailbox",
+        "pos": [
+          -41.0,
+          6.0,
+          0.49799999594688416
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/building/thatched-cottage-0e63f5.glb",
+        "colecao": "Casas",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "p4",
+        "modelo": "thatched-cottage-0e63f5",
+        "nome": "Casa 2",
+        "pos": [
+          -25.0,
+          14.0,
+          0.35600000619888306
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/curbside-mailbox-0e0736.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "p5",
+        "modelo": "curbside-mailbox-0e0736",
+        "nome": "Curbside Mailbox",
+        "pos": [
+          -21.0,
+          6.0,
+          0.5239999890327454
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/building/a-frame-cabin-6cb550.glb",
+        "colecao": "Casas",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "p6",
+        "modelo": "a-frame-cabin-6cb550",
+        "nome": "Casa 3",
+        "pos": [
+          -5.0,
+          14.0,
+          0.35199999809265137
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/curbside-mailbox-0e0736.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "p7",
+        "modelo": "curbside-mailbox-0e0736",
+        "nome": "Curbside Mailbox",
+        "pos": [
+          -1.0,
+          6.0,
+          0.48500001430511475
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/building/log-cabin-4fac3b.glb",
+        "colecao": "Casas",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "p8",
+        "modelo": "log-cabin-4fac3b",
+        "nome": "Casa 4",
+        "pos": [
+          35.0,
+          14.0,
+          0.34599998593330383
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/curbside-mailbox-0e0736.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "p9",
+        "modelo": "curbside-mailbox-0e0736",
+        "nome": "Curbside Mailbox",
+        "pos": [
+          39.0,
+          6.0,
+          0.48899999260902405
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/building/thatched-cottage-0e63f5.glb",
+        "colecao": "Casas",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          180.0
+        ],
+        "id": "p10",
+        "modelo": "thatched-cottage-0e63f5",
+        "nome": "Casa 5",
+        "pos": [
+          -40.0,
+          -14.0,
+          0.1889999955892563
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/curbside-mailbox-0e0736.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          180.0
+        ],
+        "id": "p11",
+        "modelo": "curbside-mailbox-0e0736",
+        "nome": "Curbside Mailbox",
+        "pos": [
+          -36.0,
+          -6.0,
+          0.5180000066757202
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/building/a-frame-cabin-6cb550.glb",
+        "colecao": "Casas",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          180.0
+        ],
+        "id": "p12",
+        "modelo": "a-frame-cabin-6cb550",
+        "nome": "Casa 6",
+        "pos": [
+          -12.0,
+          -14.0,
+          0.1899999976158142
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/curbside-mailbox-0e0736.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          180.0
+        ],
+        "id": "p13",
+        "modelo": "curbside-mailbox-0e0736",
+        "nome": "Curbside Mailbox",
+        "pos": [
+          -8.0,
+          -6.0,
+          0.5009999871253967
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/building/log-cabin-4fac3b.glb",
+        "colecao": "Casas",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          180.0
+        ],
+        "id": "p14",
+        "modelo": "log-cabin-4fac3b",
+        "nome": "Casa 7",
+        "pos": [
+          40.0,
+          -14.0,
+          0.23399999737739563
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/curbside-mailbox-0e0736.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          180.0
+        ],
+        "id": "p15",
+        "modelo": "curbside-mailbox-0e0736",
+        "nome": "Curbside Mailbox",
+        "pos": [
+          44.0,
+          -6.0,
+          0.4779999852180481
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/street-lamp-136745.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "p16",
+        "modelo": "street-lamp-136745",
+        "nome": "Street Lamp",
+        "pos": [
+          -50.0,
+          5.199999809265137,
+          0.35899999737739563
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/street-lamp-136745.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          180.0
+        ],
+        "id": "p17",
+        "modelo": "street-lamp-136745",
+        "nome": "Street Lamp",
+        "pos": [
+          -40.0,
+          -5.199999809265137,
+          0.4309999942779541
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/street-lamp-136745.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "p18",
+        "modelo": "street-lamp-136745",
+        "nome": "Street Lamp",
+        "pos": [
+          -30.0,
+          5.199999809265137,
+          0.453000009059906
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/street-lamp-136745.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          180.0
+        ],
+        "id": "p19",
+        "modelo": "street-lamp-136745",
+        "nome": "Street Lamp",
+        "pos": [
+          -20.0,
+          -5.199999809265137,
+          0.4519999921321869
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/street-lamp-136745.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "p20",
+        "modelo": "street-lamp-136745",
+        "nome": "Street Lamp",
+        "pos": [
+          -10.0,
+          5.199999809265137,
+          0.4350000023841858
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/street-lamp-136745.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          180.0
+        ],
+        "id": "p21",
+        "modelo": "street-lamp-136745",
+        "nome": "Street Lamp",
+        "pos": [
+          0.0,
+          -5.199999809265137,
+          0.41200000047683716
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/street-lamp-136745.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "p22",
+        "modelo": "street-lamp-136745",
+        "nome": "Street Lamp",
+        "pos": [
+          30.0,
+          5.199999809265137,
+          0.41600000858306885
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/street-lamp-136745.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          180.0
+        ],
+        "id": "p23",
+        "modelo": "street-lamp-136745",
+        "nome": "Street Lamp",
+        "pos": [
+          40.0,
+          -5.199999809265137,
+          0.41600000858306885
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/street-lamp-136745.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "p24",
+        "modelo": "street-lamp-136745",
+        "nome": "Street Lamp",
+        "pos": [
+          50.0,
+          5.199999809265137,
+          0.38499999046325684
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/street-lamp-136745.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          180.0
+        ],
+        "id": "p25",
+        "modelo": "street-lamp-136745",
+        "nome": "Street Lamp",
+        "pos": [
+          55.0,
+          -5.199999809265137,
+          0.367000013589859
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/vehicle/suburban-pickup-truck-d15ea2.glb",
+        "colecao": "Carros",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          90.0
+        ],
+        "id": "p26",
+        "modelo": "suburban-pickup-truck-d15ea2",
+        "nome": "Picape",
+        "pos": [
+          -20.0,
+          2.0,
+          0.4440000057220459
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/vehicle/compact-hatchback-386417.glb",
+        "colecao": "Carros",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          270.0
+        ],
+        "id": "p27",
+        "modelo": "compact-hatchback-386417",
+        "nome": "Carro",
+        "pos": [
+          22.0,
+          -2.0,
+          0.5559999942779541
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/vehicle/boxy-sedan-70s-7d55f7.glb",
+        "colecao": "Carros",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          90.0
+        ],
+        "id": "p28",
+        "modelo": "boxy-sedan-70s-7d55f7",
+        "nome": "Sedã",
+        "pos": [
+          -33.0,
+          8.5,
+          0.4869999885559082
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/vehicle/city-bicycle-5b67d1.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          20.0
+        ],
+        "id": "p29",
+        "modelo": "city-bicycle-5b67d1",
+        "nome": "City Bicycle",
+        "pos": [
+          -8.0,
+          6.0,
+          0.5009999871253967
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fire-hydrant-b68b17.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "p30",
+        "modelo": "fire-hydrant-b68b17",
+        "nome": "Fire Hydrant",
+        "pos": [
+          8.0,
+          5.5,
+          0.48100000619888306
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/metal-trash-can-f57043.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "p31",
+        "modelo": "metal-trash-can-f57043",
+        "nome": "Metal Trash Can",
+        "pos": [
+          -27.0,
+          6.0,
+          0.5249999761581421
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/metal-trash-can-f57043.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "p32",
+        "modelo": "metal-trash-can-f57043",
+        "nome": "Metal Trash Can",
+        "pos": [
+          46.5,
+          -6.0,
+          0.44999998807907104
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/campus-bench-0d6036.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "p33",
+        "modelo": "campus-bench-0d6036",
+        "nome": "Campus Bench",
+        "pos": [
+          25.0,
+          6.0,
+          0.503000020980835
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/street-sign-post-c621b4.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "p34",
+        "modelo": "street-sign-post-c621b4",
+        "nome": "Street Sign Post",
+        "pos": [
+          19.0,
+          -5.5,
+          0.4729999899864197
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/traffic-cone-33e81e.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "p35",
+        "modelo": "traffic-cone-33e81e",
+        "nome": "Traffic Cone",
+        "pos": [
+          13.0,
+          -20.0,
+          0.41100001335144043
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/traffic-cone-33e81e.glb",
+        "colecao": "Rua",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "id": "p36",
+        "modelo": "traffic-cone-33e81e",
+        "nome": "Traffic Cone",
+        "pos": [
+          17.0,
+          -24.0,
+          0.39100000262260437
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/backyard-doghouse-50a492.glb",
+        "colecao": "Casas",
+        "escala": 1.0,
+        "giro": [
+          0.0,
+          0.0,
+          32.0053825378418
+        ],
+        "id": "p37",
+        "modelo": "backyard-doghouse-50a492",
+        "nome": "Backyard Doghouse",
+        "pos": [
+          -50.0,
+          22.0,
+          0.21699999272823334
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/young-pine-0d7695.glb",
+        "colecao": "Natureza",
+        "escala": 0.875,
+        "giro": [
+          0.0,
+          0.0,
+          65.9729995727539
+        ],
+        "id": "p38",
+        "modelo": "young-pine-0d7695",
+        "nome": "Árvores do bairro",
+        "pos": [
+          44.57899856567383,
+          16.865999221801758,
+          0.22200000286102295
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/birch-tree-181b33.glb",
+        "colecao": "Natureza",
+        "escala": 1.0440000295639038,
+        "giro": [
+          0.0,
+          0.0,
+          281.6830139160156
+        ],
+        "id": "p39",
+        "modelo": "birch-tree-181b33",
+        "nome": "Árvores do bairro",
+        "pos": [
+          -0.029999999329447746,
+          32.54199981689453,
+          -0.029999999329447746
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/broad-canopy-shade-tree-e7c4a2.glb",
+        "colecao": "Natureza",
+        "escala": 0.9330000281333923,
+        "giro": [
+          0.0,
+          0.0,
+          227.8470001220703
+        ],
+        "id": "p40",
+        "modelo": "broad-canopy-shade-tree-e7c4a2",
+        "nome": "Árvores do bairro",
+        "pos": [
+          57.45100021362305,
+          56.45899963378906,
+          0.17299999296665192
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/young-pine-0d7695.glb",
+        "colecao": "Natureza",
+        "escala": 0.9490000009536743,
+        "giro": [
+          0.0,
+          0.0,
+          316.3909912109375
+        ],
+        "id": "p41",
+        "modelo": "young-pine-0d7695",
+        "nome": "Árvores do bairro",
+        "pos": [
+          -33.167999267578125,
+          41.30500030517578,
+          -0.14800000190734863
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/broad-canopy-shade-tree-e7c4a2.glb",
+        "colecao": "Natureza",
+        "escala": 1.0130000114440918,
+        "giro": [
+          0.0,
+          0.0,
+          76.28399658203125
+        ],
+        "id": "p42",
+        "modelo": "broad-canopy-shade-tree-e7c4a2",
+        "nome": "Árvores do bairro",
+        "pos": [
+          -14.062000274658203,
+          34.108001708984375,
+          -0.09700000286102295
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/birch-tree-181b33.glb",
+        "colecao": "Natureza",
+        "escala": 0.9639999866485596,
+        "giro": [
+          0.0,
+          0.0,
+          208.3419952392578
+        ],
+        "id": "p43",
+        "modelo": "birch-tree-181b33",
+        "nome": "Árvores do bairro",
+        "pos": [
+          5.802000045776367,
+          45.277000427246094,
+          -0.057999998331069946
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/birch-tree-181b33.glb",
+        "colecao": "Natureza",
+        "escala": 0.9010000228881836,
+        "giro": [
+          0.0,
+          0.0,
+          149.9600067138672
+        ],
+        "id": "p44",
+        "modelo": "birch-tree-181b33",
+        "nome": "Árvores do bairro",
+        "pos": [
+          34.367000579833984,
+          24.014999389648438,
+          0.1120000034570694
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/broad-canopy-shade-tree-e7c4a2.glb",
+        "colecao": "Natureza",
+        "escala": 0.9599999785423279,
+        "giro": [
+          0.0,
+          0.0,
+          261.7650146484375
+        ],
+        "id": "p45",
+        "modelo": "broad-canopy-shade-tree-e7c4a2",
+        "nome": "Árvores do bairro",
+        "pos": [
+          8.944000244140625,
+          34.861000061035156,
+          0.04600000008940697
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/young-pine-0d7695.glb",
+        "colecao": "Natureza",
+        "escala": 0.9079999923706055,
+        "giro": [
+          0.0,
+          0.0,
+          159.43099975585938
+        ],
+        "id": "p46",
+        "modelo": "young-pine-0d7695",
+        "nome": "Árvores do bairro",
+        "pos": [
+          51.709999084472656,
+          10.463000297546387,
+          0.2720000147819519
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/broad-canopy-shade-tree-e7c4a2.glb",
+        "colecao": "Natureza",
+        "escala": 1.0269999504089355,
+        "giro": [
+          0.0,
+          0.0,
+          229.0749969482422
+        ],
+        "id": "p47",
+        "modelo": "broad-canopy-shade-tree-e7c4a2",
+        "nome": "Árvores do bairro",
+        "pos": [
+          54.3489990234375,
+          28.416000366210938,
+          0.11699999868869781
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/broad-canopy-shade-tree-e7c4a2.glb",
+        "colecao": "Natureza",
+        "escala": 1.1360000371932983,
+        "giro": [
+          0.0,
+          0.0,
+          180.39599609375
+        ],
+        "id": "p48",
+        "modelo": "broad-canopy-shade-tree-e7c4a2",
+        "nome": "Árvores do bairro",
+        "pos": [
+          28.937999725341797,
+          -39.75199890136719,
+          -0.07100000232458115
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/young-pine-0d7695.glb",
+        "colecao": "Natureza",
+        "escala": 1.0729999542236328,
+        "giro": [
+          0.0,
+          0.0,
+          265.61700439453125
+        ],
+        "id": "p49",
+        "modelo": "young-pine-0d7695",
+        "nome": "Árvores do bairro",
+        "pos": [
+          38.35100173950195,
+          47.9119987487793,
+          0.03999999910593033
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/broad-canopy-shade-tree-e7c4a2.glb",
+        "colecao": "Natureza",
+        "escala": 0.8600000143051147,
+        "giro": [
+          0.0,
+          0.0,
+          114.3489990234375
+        ],
+        "id": "p50",
+        "modelo": "broad-canopy-shade-tree-e7c4a2",
+        "nome": "Árvores do bairro",
+        "pos": [
+          -1.0130000114440918,
+          -13.833000183105469,
+          0.19499999284744263
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/birch-tree-181b33.glb",
+        "colecao": "Natureza",
+        "escala": 1.0180000066757202,
+        "giro": [
+          0.0,
+          0.0,
+          313.6839904785156
+        ],
+        "id": "p51",
+        "modelo": "birch-tree-181b33",
+        "nome": "Árvores do bairro",
+        "pos": [
+          -24.937000274658203,
+          -30.559999465942383,
+          -0.07999999821186066
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/broad-canopy-shade-tree-e7c4a2.glb",
+        "colecao": "Natureza",
+        "escala": 1.055999994277954,
+        "giro": [
+          0.0,
+          0.0,
+          135.40499877929688
+        ],
+        "id": "p52",
+        "modelo": "broad-canopy-shade-tree-e7c4a2",
+        "nome": "Árvores do bairro",
+        "pos": [
+          28.753000259399414,
+          -30.312999725341797,
+          0.006000000052154064
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/broad-canopy-shade-tree-e7c4a2.glb",
+        "colecao": "Natureza",
+        "escala": 0.9739999771118164,
+        "giro": [
+          0.0,
+          0.0,
+          141.70399475097656
+        ],
+        "id": "p53",
+        "modelo": "broad-canopy-shade-tree-e7c4a2",
+        "nome": "Árvores do bairro",
+        "pos": [
+          26.47100067138672,
+          35.097999572753906,
+          0.024000000208616257
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/broad-canopy-shade-tree-e7c4a2.glb",
+        "colecao": "Natureza",
+        "escala": 0.8769999742507935,
+        "giro": [
+          0.0,
+          0.0,
+          128.89199829101562
+        ],
+        "id": "p54",
+        "modelo": "broad-canopy-shade-tree-e7c4a2",
+        "nome": "Árvores do bairro",
+        "pos": [
+          -20.115999221801758,
+          -18.93400001525879,
+          0.003000000026077032
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/young-pine-0d7695.glb",
+        "colecao": "Natureza",
+        "escala": 0.9459999799728394,
+        "giro": [
+          0.0,
+          0.0,
+          132.34800720214844
+        ],
+        "id": "p55",
+        "modelo": "young-pine-0d7695",
+        "nome": "Árvores do bairro",
+        "pos": [
+          19.381000518798828,
+          29.51099967956543,
+          0.017999999225139618
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/birch-tree-181b33.glb",
+        "colecao": "Natureza",
+        "escala": 1.0829999446868896,
+        "giro": [
+          0.0,
+          0.0,
+          20.46500015258789
+        ],
+        "id": "p56",
+        "modelo": "birch-tree-181b33",
+        "nome": "Árvores do bairro",
+        "pos": [
+          -25.57200050354004,
+          -7.011000156402588,
+          0.41499999165534973
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/birch-tree-181b33.glb",
+        "colecao": "Natureza",
+        "escala": 0.9470000267028809,
+        "giro": [
+          0.0,
+          0.0,
+          296.84600830078125
+        ],
+        "id": "p57",
+        "modelo": "birch-tree-181b33",
+        "nome": "Árvores do bairro",
+        "pos": [
+          -33.95000076293945,
+          -56.926998138427734,
+          0.16699999570846558
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/young-pine-0d7695.glb",
+        "colecao": "Natureza",
+        "escala": 0.8539999723434448,
+        "giro": [
+          0.0,
+          0.0,
+          322.9429931640625
+        ],
+        "id": "p58",
+        "modelo": "young-pine-0d7695",
+        "nome": "Árvores do bairro",
+        "pos": [
+          -5.5229997634887695,
+          46.233001708984375,
+          -0.20000000298023224
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/broad-canopy-shade-tree-e7c4a2.glb",
+        "colecao": "Natureza",
+        "escala": 0.9670000076293945,
+        "giro": [
+          0.0,
+          0.0,
+          13.9399995803833
+        ],
+        "id": "p59",
+        "modelo": "broad-canopy-shade-tree-e7c4a2",
+        "nome": "Árvores do bairro",
+        "pos": [
+          -14.321999549865723,
+          -53.83399963378906,
+          -0.032999999821186066
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/broad-canopy-shade-tree-e7c4a2.glb",
+        "colecao": "Natureza",
+        "escala": 1.0140000581741333,
+        "giro": [
+          0.0,
+          0.0,
+          308.89801025390625
+        ],
+        "id": "p60",
+        "modelo": "broad-canopy-shade-tree-e7c4a2",
+        "nome": "Árvores do bairro",
+        "pos": [
+          -3.2290000915527344,
+          -29.847999572753906,
+          0.11900000274181366
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/birch-tree-181b33.glb",
+        "colecao": "Natureza",
+        "escala": 1.0770000219345093,
+        "giro": [
+          0.0,
+          0.0,
+          182.4290008544922
+        ],
+        "id": "p61",
+        "modelo": "birch-tree-181b33",
+        "nome": "Árvores do bairro",
+        "pos": [
+          -32.470001220703125,
+          -46.88600158691406,
+          0.05700000002980232
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/birch-tree-181b33.glb",
+        "colecao": "Natureza",
+        "escala": 0.8949999809265137,
+        "giro": [
+          0.0,
+          0.0,
+          16.88599967956543
+        ],
+        "id": "p62",
+        "modelo": "birch-tree-181b33",
+        "nome": "Árvores do bairro",
+        "pos": [
+          -31.02400016784668,
+          26.072999954223633,
+          0.08100000023841858
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/broad-canopy-shade-tree-e7c4a2.glb",
+        "colecao": "Natureza",
+        "escala": 1.090000033378601,
+        "giro": [
+          0.0,
+          0.0,
+          281.4630126953125
+        ],
+        "id": "p63",
+        "modelo": "broad-canopy-shade-tree-e7c4a2",
+        "nome": "Árvores do bairro",
+        "pos": [
+          8.526000022888184,
+          -42.23400115966797,
+          0.1809999942779541
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/broad-canopy-shade-tree-e7c4a2.glb",
+        "colecao": "Natureza",
+        "escala": 0.9549999833106995,
+        "giro": [
+          0.0,
+          0.0,
+          190.6320037841797
+        ],
+        "id": "p64",
+        "modelo": "broad-canopy-shade-tree-e7c4a2",
+        "nome": "Árvores do bairro",
+        "pos": [
+          -12.822999954223633,
+          18.690000534057617,
+          0.2029999941587448
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/broad-canopy-shade-tree-e7c4a2.glb",
+        "colecao": "Natureza",
+        "escala": 1.1380000114440918,
+        "giro": [
+          0.0,
+          0.0,
+          187.656005859375
+        ],
+        "id": "p65",
+        "modelo": "broad-canopy-shade-tree-e7c4a2",
+        "nome": "Árvores do bairro",
+        "pos": [
+          -43.94499969482422,
+          -48.250999450683594,
+          0.08299999684095383
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/birch-tree-181b33.glb",
+        "colecao": "Natureza",
+        "escala": 1.1440000534057617,
+        "giro": [
+          0.0,
+          0.0,
+          48.99599838256836
+        ],
+        "id": "p66",
+        "modelo": "birch-tree-181b33",
+        "nome": "Árvores do bairro",
+        "pos": [
+          50.15800094604492,
+          38.73699951171875,
+          0.09399999678134918
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/young-pine-0d7695.glb",
+        "colecao": "Natureza",
+        "escala": 0.9539999961853027,
+        "giro": [
+          0.0,
+          0.0,
+          295.2149963378906
+        ],
+        "id": "p67",
+        "modelo": "young-pine-0d7695",
+        "nome": "Árvores do bairro",
+        "pos": [
+          -57.650001525878906,
+          -13.151000022888184,
+          0.07199999690055847
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/young-pine-0d7695.glb",
+        "colecao": "Natureza",
+        "escala": 0.9089999794960022,
+        "giro": [
+          0.0,
+          0.0,
+          139.41299438476562
+        ],
+        "id": "p68",
+        "modelo": "young-pine-0d7695",
+        "nome": "Árvores do bairro",
+        "pos": [
+          39.56100082397461,
+          -50.45500183105469,
+          -0.026000000536441803
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/birch-tree-181b33.glb",
+        "colecao": "Natureza",
+        "escala": 1.11899995803833,
+        "giro": [
+          0.0,
+          0.0,
+          184.0959930419922
+        ],
+        "id": "p69",
+        "modelo": "birch-tree-181b33",
+        "nome": "Árvores do bairro",
+        "pos": [
+          45.6609992980957,
+          55.694000244140625,
+          0.014999999664723873
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/birch-tree-181b33.glb",
+        "colecao": "Natureza",
+        "escala": 1.0329999923706055,
+        "giro": [
+          0.0,
+          0.0,
+          98.17400360107422
+        ],
+        "id": "p70",
+        "modelo": "birch-tree-181b33",
+        "nome": "Árvores do bairro",
+        "pos": [
+          4.159999847412109,
+          -55.79199981689453,
+          -0.29899999499320984
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/broad-canopy-shade-tree-e7c4a2.glb",
+        "colecao": "Natureza",
+        "escala": 0.9879999756813049,
+        "giro": [
+          0.0,
+          0.0,
+          303.4150085449219
+        ],
+        "id": "p71",
+        "modelo": "broad-canopy-shade-tree-e7c4a2",
+        "nome": "Árvores do bairro",
+        "pos": [
+          -38.7859992980957,
+          -27.033000946044922,
+          -0.0729999989271164
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/broad-canopy-shade-tree-e7c4a2.glb",
+        "colecao": "Natureza",
+        "escala": 1.059000015258789,
+        "giro": [
+          0.0,
+          0.0,
+          338.9339904785156
+        ],
+        "id": "p72",
+        "modelo": "broad-canopy-shade-tree-e7c4a2",
+        "nome": "Árvores do bairro",
+        "pos": [
+          -25.08300018310547,
+          46.7140007019043,
+          -0.210999995470047
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/broad-canopy-shade-tree-e7c4a2.glb",
+        "colecao": "Natureza",
+        "escala": 1.1440000534057617,
+        "giro": [
+          0.0,
+          0.0,
+          146.31300354003906
+        ],
+        "id": "p73",
+        "modelo": "broad-canopy-shade-tree-e7c4a2",
+        "nome": "Árvores do bairro",
+        "pos": [
+          9.682999610900879,
+          14.092000007629395,
+          0.15700000524520874
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/young-pine-0d7695.glb",
+        "colecao": "Natureza",
+        "escala": 0.9419999718666077,
+        "giro": [
+          0.0,
+          0.0,
+          47.80699920654297
+        ],
+        "id": "p74",
+        "modelo": "young-pine-0d7695",
+        "nome": "Árvores do bairro",
+        "pos": [
+          -46.14899826049805,
+          30.554000854492188,
+          -0.006000000052154064
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/broad-canopy-shade-tree-e7c4a2.glb",
+        "colecao": "Natureza",
+        "escala": 1.13100004196167,
+        "giro": [
+          0.0,
+          0.0,
+          177.90199279785156
+        ],
+        "id": "p75",
+        "modelo": "broad-canopy-shade-tree-e7c4a2",
+        "nome": "Árvores do bairro",
+        "pos": [
+          -56.20500183105469,
+          39.41600036621094,
+          0.006000000052154064
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/young-pine-0d7695.glb",
+        "colecao": "Natureza",
+        "escala": 0.953000009059906,
+        "giro": [
+          0.0,
+          0.0,
+          37.3390007019043
+        ],
+        "id": "p76",
+        "modelo": "young-pine-0d7695",
+        "nome": "Árvores do bairro",
+        "pos": [
+          56.941001892089844,
+          19.04400062561035,
+          0.20000000298023224
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/broad-canopy-shade-tree-e7c4a2.glb",
+        "colecao": "Natureza",
+        "escala": 1.0490000247955322,
+        "giro": [
+          0.0,
+          0.0,
+          157.5760040283203
+        ],
+        "id": "p77",
+        "modelo": "broad-canopy-shade-tree-e7c4a2",
+        "nome": "Árvores do bairro",
+        "pos": [
+          -47.875,
+          -12.378999710083008,
+          0.11400000005960464
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/birch-tree-181b33.glb",
+        "colecao": "Natureza",
+        "escala": 1.0870000123977661,
+        "giro": [
+          0.0,
+          0.0,
+          226.98199462890625
+        ],
+        "id": "p78",
+        "modelo": "birch-tree-181b33",
+        "nome": "Árvores do bairro",
+        "pos": [
+          -55.63600158691406,
+          -23.200000762939453,
+          0.1340000033378601
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/young-pine-0d7695.glb",
+        "colecao": "Natureza",
+        "escala": 1.069000005722046,
+        "giro": [
+          0.0,
+          0.0,
+          155.9949951171875
+        ],
+        "id": "p79",
+        "modelo": "young-pine-0d7695",
+        "nome": "Árvores do bairro",
+        "pos": [
+          41.270999908447266,
+          -37.59199905395508,
+          0.019999999552965164
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/birch-tree-181b33.glb",
+        "colecao": "Natureza",
+        "escala": 1.0169999599456787,
+        "giro": [
+          0.0,
+          0.0,
+          187.89599609375
+        ],
+        "id": "p80",
+        "modelo": "birch-tree-181b33",
+        "nome": "Árvores do bairro",
+        "pos": [
+          22.84600067138672,
+          18.885000228881836,
+          0.10100000351667404
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/birch-tree-181b33.glb",
+        "colecao": "Natureza",
+        "escala": 1.069000005722046,
+        "giro": [
+          0.0,
+          0.0,
+          265.35699462890625
+        ],
+        "id": "p81",
+        "modelo": "birch-tree-181b33",
+        "nome": "Árvores do bairro",
+        "pos": [
+          -31.902999877929688,
+          52.680999755859375,
+          -0.21799999475479126
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/birch-tree-181b33.glb",
+        "colecao": "Natureza",
+        "escala": 0.9779999852180481,
+        "giro": [
+          0.0,
+          0.0,
+          346.635986328125
+        ],
+        "id": "p82",
+        "modelo": "birch-tree-181b33",
+        "nome": "Árvores do bairro",
+        "pos": [
+          42.20899963378906,
+          -24.392000198364258,
+          0.10999999940395355
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 1.0640000104904175,
+        "giro": [
+          0.0,
+          0.0,
+          330.84100341796875
+        ],
+        "id": "p83",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          -24.746000289916992,
+          7.242000102996826,
+          0.5189999938011169
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 1.059000015258789,
+        "giro": [
+          0.0,
+          0.0,
+          180.5330047607422
+        ],
+        "id": "p84",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          -44.301998138427734,
+          43.8849983215332,
+          -0.009999999776482582
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 0.8650000095367432,
+        "giro": [
+          0.0,
+          0.0,
+          45.47999954223633
+        ],
+        "id": "p85",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          -21.6299991607666,
+          -24.11199951171875,
+          0.054999999701976776
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.1410000324249268,
+        "giro": [
+          0.0,
+          0.0,
+          152.00100708007812
+        ],
+        "id": "p86",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          -56.3849983215332,
+          -39.935001373291016,
+          0.2630000114440918
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 1.1449999809265137,
+        "giro": [
+          0.0,
+          0.0,
+          62.61199951171875
+        ],
+        "id": "p87",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          -33.9010009765625,
+          35.654998779296875,
+          0.009999999776482582
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 1.121000051498413,
+        "giro": [
+          0.0,
+          0.0,
+          68.97599792480469
+        ],
+        "id": "p88",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          -6.304999828338623,
+          -56.117000579833984,
+          -0.08799999952316284
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 1.0959999561309814,
+        "giro": [
+          0.0,
+          0.0,
+          308.19000244140625
+        ],
+        "id": "p89",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          -6.255000114440918,
+          -22.336999893188477,
+          0.2540000081062317
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 0.9800000190734863,
+        "giro": [
+          0.0,
+          0.0,
+          4.743000030517578
+        ],
+        "id": "p90",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          -0.550000011920929,
+          -18.049999237060547,
+          0.3179999887943268
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.1180000305175781,
+        "giro": [
+          0.0,
+          0.0,
+          193.13900756835938
+        ],
+        "id": "p91",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          34.402000427246094,
+          41.91400146484375,
+          0.1679999977350235
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 1.0570000410079956,
+        "giro": [
+          0.0,
+          0.0,
+          311.68499755859375
+        ],
+        "id": "p92",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          -28.381000518798828,
+          -11.470000267028809,
+          0.2150000035762787
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.0199999809265137,
+        "giro": [
+          0.0,
+          0.0,
+          187.60299682617188
+        ],
+        "id": "p93",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          -6.214000225067139,
+          -30.400999069213867,
+          0.17800000309944153
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.0049999952316284,
+        "giro": [
+          0.0,
+          0.0,
+          341.3479919433594
+        ],
+        "id": "p94",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          -18.683000564575195,
+          31.652999877929688,
+          0.06800000369548798
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 0.8579999804496765,
+        "giro": [
+          0.0,
+          0.0,
+          69.58999633789062
+        ],
+        "id": "p95",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          51.07400131225586,
+          54.28799819946289,
+          0.19599999487400055
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 0.953000009059906,
+        "giro": [
+          0.0,
+          0.0,
+          196.85800170898438
+        ],
+        "id": "p96",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          -20.05299949645996,
+          18.270999908447266,
+          0.3269999921321869
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 1.100000023841858,
+        "giro": [
+          0.0,
+          0.0,
+          50.95800018310547
+        ],
+        "id": "p97",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          45.98099899291992,
+          -37.52199935913086,
+          0.1289999932050705
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.0130000114440918,
+        "giro": [
+          0.0,
+          0.0,
+          342.34600830078125
+        ],
+        "id": "p98",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          2.628000020980835,
+          -19.945999145507812,
+          0.33899998664855957
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 0.9929999709129333,
+        "giro": [
+          0.0,
+          0.0,
+          67.66799926757812
+        ],
+        "id": "p99",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          -39.472999572753906,
+          27.259000778198242,
+          0.11599999666213989
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 0.8809999823570251,
+        "giro": [
+          0.0,
+          0.0,
+          207.33099365234375
+        ],
+        "id": "p100",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          5.614999771118164,
+          -27.051000595092773,
+          0.33399999141693115
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 0.9200000166893005,
+        "giro": [
+          0.0,
+          0.0,
+          3.38700008392334
+        ],
+        "id": "p101",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          -9.166000366210938,
+          -48.92100143432617,
+          0.012000000104308128
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.1430000066757202,
+        "giro": [
+          0.0,
+          0.0,
+          209.99899291992188
+        ],
+        "id": "p102",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          -26.288999557495117,
+          -31.951000213623047,
+          0.01899999938905239
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 1.0479999780654907,
+        "giro": [
+          0.0,
+          0.0,
+          26.47599983215332
+        ],
+        "id": "p103",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          -39.303001403808594,
+          -23.965999603271484,
+          0.02800000086426735
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 1.0449999570846558,
+        "giro": [
+          0.0,
+          0.0,
+          42.816001892089844
+        ],
+        "id": "p104",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          0.020999999716877937,
+          26.56999969482422,
+          0.11999999731779099
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 0.8740000128746033,
+        "giro": [
+          0.0,
+          0.0,
+          36.402000427246094
+        ],
+        "id": "p105",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          -24.031999588012695,
+          -28.740999221801758,
+          0.026000000536441803
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 1.1030000448226929,
+        "giro": [
+          0.0,
+          0.0,
+          34.165000915527344
+        ],
+        "id": "p106",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          8.305999755859375,
+          49.577999114990234,
+          -0.009999999776482582
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 0.9599999785423279,
+        "giro": [
+          0.0,
+          0.0,
+          120.29499816894531
+        ],
+        "id": "p107",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          28.65399932861328,
+          39.46500015258789,
+          0.1679999977350235
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 0.902999997138977,
+        "giro": [
+          0.0,
+          0.0,
+          226.77499389648438
+        ],
+        "id": "p108",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          -38.44300079345703,
+          51.94900131225586,
+          -0.06300000101327896
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 0.9369999766349792,
+        "giro": [
+          0.0,
+          0.0,
+          114.90599822998047
+        ],
+        "id": "p109",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          43.130001068115234,
+          8.854000091552734,
+          0.4390000104904175
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 0.890999972820282,
+        "giro": [
+          0.0,
+          0.0,
+          138.76100158691406
+        ],
+        "id": "p110",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          -26.009000778198242,
+          38.14099884033203,
+          -0.020999999716877937
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 1.0199999809265137,
+        "giro": [
+          0.0,
+          0.0,
+          222.65199279785156
+        ],
+        "id": "p111",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          -8.470999717712402,
+          -19.798999786376953,
+          0.2280000001192093
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 0.9909999966621399,
+        "giro": [
+          0.0,
+          0.0,
+          275.59698486328125
+        ],
+        "id": "p112",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          27.88599967956543,
+          -10.765000343322754,
+          0.3140000104904175
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 0.8759999871253967,
+        "giro": [
+          0.0,
+          0.0,
+          33.90599822998047
+        ],
+        "id": "p113",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          -56.9109992980957,
+          -50.229000091552734,
+          0.18000000715255737
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 0.8669999837875366,
+        "giro": [
+          0.0,
+          0.0,
+          107.56199645996094
+        ],
+        "id": "p114",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          35.26499938964844,
+          35.90299987792969,
+          0.15800000727176666
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 1.0950000286102295,
+        "giro": [
+          0.0,
+          0.0,
+          58.891998291015625
+        ],
+        "id": "p115",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          51.52899932861328,
+          -11.996999740600586,
+          0.1860000044107437
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.100000023841858,
+        "giro": [
+          0.0,
+          0.0,
+          207.80499267578125
+        ],
+        "id": "p116",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          -32.34400177001953,
+          -22.51099967956543,
+          0.03099999949336052
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 0.8619999885559082,
+        "giro": [
+          0.0,
+          0.0,
+          329.2720031738281
+        ],
+        "id": "p117",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          -56.02899932861328,
+          54.31700134277344,
+          0.11100000143051147
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.0160000324249268,
+        "giro": [
+          0.0,
+          0.0,
+          153.72900390625
+        ],
+        "id": "p118",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          3.3540000915527344,
+          -41.68299865722656,
+          0.14000000059604645
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 1.062000036239624,
+        "giro": [
+          0.0,
+          0.0,
+          353.375
+        ],
+        "id": "p119",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          38.38999938964844,
+          -49.86800003051758,
+          0.06499999761581421
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 1.128999948501587,
+        "giro": [
+          0.0,
+          0.0,
+          25.375
+        ],
+        "id": "p120",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          31.672000885009766,
+          -39.28900146484375,
+          0.04600000008940697
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 1.1160000562667847,
+        "giro": [
+          0.0,
+          0.0,
+          245.1959991455078
+        ],
+        "id": "p121",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          51.987998962402344,
+          18.809999465942383,
+          0.3059999942779541
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 0.9399999976158142,
+        "giro": [
+          0.0,
+          0.0,
+          231.98300170898438
+        ],
+        "id": "p122",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          -26.347999572753906,
+          -44.17900085449219,
+          0.09799999743700027
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 0.9449999928474426,
+        "giro": [
+          0.0,
+          0.0,
+          89.00199890136719
+        ],
+        "id": "p123",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          37.244998931884766,
+          23.645999908447266,
+          0.24799999594688416
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 0.871999979019165,
+        "giro": [
+          0.0,
+          0.0,
+          92.43599700927734
+        ],
+        "id": "p124",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          -18.236000061035156,
+          50.78200149536133,
+          -0.17499999701976776
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 1.1339999437332153,
+        "giro": [
+          0.0,
+          0.0,
+          333.4079895019531
+        ],
+        "id": "p125",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          50.42100143432617,
+          -20.538999557495117,
+          0.18700000643730164
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 1.0679999589920044,
+        "giro": [
+          0.0,
+          0.0,
+          131.33299255371094
+        ],
+        "id": "p126",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          -16.913000106811523,
+          46.928001403808594,
+          -0.13899999856948853
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 0.9909999966621399,
+        "giro": [
+          0.0,
+          0.0,
+          88.86399841308594
+        ],
+        "id": "p127",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          -55.763999938964844,
+          35.630001068115234,
+          0.13099999725818634
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.1160000562667847,
+        "giro": [
+          0.0,
+          0.0,
+          253.21499633789062
+        ],
+        "id": "p128",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          10.324000358581543,
+          36.97999954223633,
+          0.1379999965429306
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 1.0570000410079956,
+        "giro": [
+          0.0,
+          0.0,
+          119.16100311279297
+        ],
+        "id": "p129",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          -27.945999145507812,
+          53.11600112915039,
+          -0.1509999930858612
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 0.9620000123977661,
+        "giro": [
+          0.0,
+          0.0,
+          69.43800354003906
+        ],
+        "id": "p130",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          34.630001068115234,
+          -50.2400016784668,
+          0.026000000536441803
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 1.1200000047683716,
+        "giro": [
+          0.0,
+          0.0,
+          331.3999938964844
+        ],
+        "id": "p131",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          -31.66200065612793,
+          -11.305000305175781,
+          0.24199999868869781
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 1.0889999866485596,
+        "giro": [
+          0.0,
+          0.0,
+          159.69200134277344
+        ],
+        "id": "p132",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          45.060001373291016,
+          -46.33399963378906,
+          0.11400000005960464
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 1.1169999837875366,
+        "giro": [
+          0.0,
+          0.0,
+          124.83000183105469
+        ],
+        "id": "p133",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          -38.60100173950195,
+          31.363000869750977,
+          0.05900000035762787
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 1.0160000324249268,
+        "giro": [
+          0.0,
+          0.0,
+          39.319000244140625
+        ],
+        "id": "p134",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          8.72700023651123,
+          19.472000122070312,
+          0.22499999403953552
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 0.9020000100135803,
+        "giro": [
+          0.0,
+          0.0,
+          24.503000259399414
+        ],
+        "id": "p135",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          45.46799850463867,
+          30.055999755859375,
+          0.2290000021457672
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 1.0540000200271606,
+        "giro": [
+          0.0,
+          0.0,
+          321.0669860839844
+        ],
+        "id": "p136",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          4.39900016784668,
+          45.87799835205078,
+          0.019999999552965164
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 0.8899999856948853,
+        "giro": [
+          0.0,
+          0.0,
+          252.052001953125
+        ],
+        "id": "p137",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          20.547000885009766,
+          22.20599937438965,
+          0.15800000727176666
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.0010000467300415,
+        "giro": [
+          0.0,
+          0.0,
+          81.3280029296875
+        ],
+        "id": "p138",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          5.302999973297119,
+          -8.534000396728516,
+          0.4729999899864197
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.1109999418258667,
+        "giro": [
+          0.0,
+          0.0,
+          240.45799255371094
+        ],
+        "id": "p139",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          40.358001708984375,
+          -21.86400032043457,
+          0.20900000631809235
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 1.0529999732971191,
+        "giro": [
+          0.0,
+          0.0,
+          269.5780029296875
+        ],
+        "id": "p140",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          23.209999084472656,
+          -6.517000198364258,
+          0.527999997138977
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.0099999904632568,
+        "giro": [
+          0.0,
+          0.0,
+          20.406999588012695
+        ],
+        "id": "p141",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          -55.14400100708008,
+          -33.46699905395508,
+          0.25600001215934753
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.1330000162124634,
+        "giro": [
+          0.0,
+          0.0,
+          163.33200073242188
+        ],
+        "id": "p142",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          -28.756999969482422,
+          19.982999801635742,
+          0.2919999957084656
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 1.0390000343322754,
+        "giro": [
+          0.0,
+          0.0,
+          355.8500061035156
+        ],
+        "id": "p143",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          47.768001556396484,
+          32.61600112915039,
+          0.20900000631809235
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 1.1019999980926514,
+        "giro": [
+          0.0,
+          0.0,
+          154.4709930419922
+        ],
+        "id": "p144",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          17.613000869750977,
+          21.420000076293945,
+          0.18000000715255737
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 0.8880000114440918,
+        "giro": [
+          0.0,
+          0.0,
+          150.68299865722656
+        ],
+        "id": "p145",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          -32.20000076293945,
+          46.143001556396484,
+          -0.08299999684095383
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.1360000371932983,
+        "giro": [
+          0.0,
+          0.0,
+          144.86199951171875
+        ],
+        "id": "p146",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          -44.332000732421875,
+          51.06800079345703,
+          -0.013000000268220901
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 1.0679999589920044,
+        "giro": [
+          0.0,
+          0.0,
+          342.572998046875
+        ],
+        "id": "p147",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          -47.13800048828125,
+          -19.135000228881836,
+          0.15000000596046448
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 0.9800000190734863,
+        "giro": [
+          0.0,
+          0.0,
+          162.0659942626953
+        ],
+        "id": "p148",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          -14.03499984741211,
+          50.071998596191406,
+          -0.1720000058412552
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 0.9909999966621399,
+        "giro": [
+          0.0,
+          0.0,
+          266.8110046386719
+        ],
+        "id": "p149",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          -57.7760009765625,
+          28.45199966430664,
+          0.19900000095367432
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 1.0329999923706055,
+        "giro": [
+          0.0,
+          0.0,
+          79.30999755859375
+        ],
+        "id": "p150",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          -18.965999603271484,
+          10.595999717712402,
+          0.4309999942779541
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 0.9909999966621399,
+        "giro": [
+          0.0,
+          0.0,
+          107.79000091552734
+        ],
+        "id": "p151",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          -0.08500000089406967,
+          36.03499984741211,
+          0.04600000008940697
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.0390000343322754,
+        "giro": [
+          0.0,
+          0.0,
+          65.79199981689453
+        ],
+        "id": "p152",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          22.2189998626709,
+          -36.9370002746582,
+          0.3190000057220459
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.1339999437332153,
+        "giro": [
+          0.0,
+          0.0,
+          32.816001892089844
+        ],
+        "id": "p153",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          14.72599983215332,
+          19.534000396728516,
+          0.20900000631809235
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 0.902999997138977,
+        "giro": [
+          0.0,
+          0.0,
+          240.80799865722656
+        ],
+        "id": "p154",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          -42.875999450683594,
+          -39.00199890136719,
+          0.12099999934434891
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.1150000095367432,
+        "giro": [
+          0.0,
+          0.0,
+          284.8710021972656
+        ],
+        "id": "p155",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          39.5260009765625,
+          54.3380012512207,
+          0.08299999684095383
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 0.9470000267028809,
+        "giro": [
+          0.0,
+          0.0,
+          310.2099914550781
+        ],
+        "id": "p156",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          2.305999994277954,
+          12.635000228881836,
+          0.3050000071525574
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 1.1200000047683716,
+        "giro": [
+          0.0,
+          0.0,
+          338.57501220703125
+        ],
+        "id": "p157",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          -10.0600004196167,
+          10.215999603271484,
+          0.45899999141693115
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.0290000438690186,
+        "giro": [
+          0.0,
+          0.0,
+          172.30799865722656
+        ],
+        "id": "p158",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          52.71699905395508,
+          10.392000198364258,
+          0.37400001287460327
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 0.9869999885559082,
+        "giro": [
+          0.0,
+          0.0,
+          230.9149932861328
+        ],
+        "id": "p159",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          9.498000144958496,
+          -54.58599853515625,
+          0.027000000700354576
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.034000039100647,
+        "giro": [
+          0.0,
+          0.0,
+          195.0760040283203
+        ],
+        "id": "p160",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          -26.881999969482422,
+          -50.70000076293945,
+          0.20900000631809235
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 1.128000020980835,
+        "giro": [
+          0.0,
+          0.0,
+          144.44900512695312
+        ],
+        "id": "p161",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          50.32400131225586,
+          -33.81800079345703,
+          0.13199999928474426
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.1430000066757202,
+        "giro": [
+          0.0,
+          0.0,
+          196.31100463867188
+        ],
+        "id": "p162",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          57.066001892089844,
+          -46.72999954223633,
+          0.0820000022649765
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 0.9509999752044678,
+        "giro": [
+          0.0,
+          0.0,
+          236.47799682617188
+        ],
+        "id": "p163",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          4.684999942779541,
+          8.024999618530273,
+          0.47699999809265137
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 1.00600004196167,
+        "giro": [
+          0.0,
+          0.0,
+          320.5119934082031
+        ],
+        "id": "p164",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          -21.36199951171875,
+          -42.066001892089844,
+          0.04600000008940697
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 0.8980000019073486,
+        "giro": [
+          0.0,
+          0.0,
+          331.95001220703125
+        ],
+        "id": "p165",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          28.80500030517578,
+          31.156999588012695,
+          0.10899999737739563
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 0.9079999923706055,
+        "giro": [
+          0.0,
+          0.0,
+          77.03500366210938
+        ],
+        "id": "p166",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          37.27399826049805,
+          32.698001861572266,
+          0.1720000058412552
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 0.8619999885559082,
+        "giro": [
+          0.0,
+          0.0,
+          38.09299850463867
+        ],
+        "id": "p167",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          45.904998779296875,
+          -57.9119987487793,
+          0.10700000077486038
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 0.925000011920929,
+        "giro": [
+          0.0,
+          0.0,
+          185.91700744628906
+        ],
+        "id": "p168",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          19.915000915527344,
+          10.765000343322754,
+          0.3319999873638153
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 1.0750000476837158,
+        "giro": [
+          0.0,
+          0.0,
+          331.1669921875
+        ],
+        "id": "p169",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          50.452999114990234,
+          -27.382999420166016,
+          0.17900000512599945
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 0.8849999904632568,
+        "giro": [
+          0.0,
+          0.0,
+          92.83899688720703
+        ],
+        "id": "p170",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          -31.231000900268555,
+          41.71200180053711,
+          -0.054999999701976776
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 0.871999979019165,
+        "giro": [
+          0.0,
+          0.0,
+          51.69200134277344
+        ],
+        "id": "p171",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          -21.141000747680664,
+          6.40500020980835,
+          0.5230000019073486
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.1009999513626099,
+        "giro": [
+          0.0,
+          0.0,
+          99.42900085449219
+        ],
+        "id": "p172",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          -6.894000053405762,
+          49.41899871826172,
+          -0.1420000046491623
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 0.8629999756813049,
+        "giro": [
+          0.0,
+          0.0,
+          31.993999481201172
+        ],
+        "id": "p173",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          29.763999938964844,
+          56.16699981689453,
+          0.027000000700354576
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.0360000133514404,
+        "giro": [
+          0.0,
+          0.0,
+          272.0690002441406
+        ],
+        "id": "p174",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          -16.25,
+          40.59400177001953,
+          -0.07699999958276749
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 0.8759999871253967,
+        "giro": [
+          0.0,
+          0.0,
+          173.93800354003906
+        ],
+        "id": "p175",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          -24.72599983215332,
+          31.041000366210938,
+          0.0989999994635582
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 0.996999979019165,
+        "giro": [
+          0.0,
+          0.0,
+          300.37701416015625
+        ],
+        "id": "p176",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          23.124000549316406,
+          16.7450008392334,
+          0.2370000034570694
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 0.9210000038146973,
+        "giro": [
+          0.0,
+          0.0,
+          112.21299743652344
+        ],
+        "id": "p177",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          45.564998626708984,
+          -26.618000030517578,
+          0.20000000298023224
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 0.875,
+        "giro": [
+          0.0,
+          0.0,
+          215.85699462890625
+        ],
+        "id": "p178",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          55.35300064086914,
+          -49.571998596191406,
+          0.09799999743700027
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 1.034000039100647,
+        "giro": [
+          0.0,
+          0.0,
+          31.232999801635742
+        ],
+        "id": "p179",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          57.48099899291992,
+          -23.149999618530273,
+          0.1420000046491623
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 0.8939999938011169,
+        "giro": [
+          0.0,
+          0.0,
+          86.2229995727539
+        ],
+        "id": "p180",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          -4.796999931335449,
+          45.525001525878906,
+          -0.0860000029206276
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 1.0820000171661377,
+        "giro": [
+          0.0,
+          0.0,
+          253.9709930419922
+        ],
+        "id": "p181",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          -45.07500076293945,
+          -56.112998962402344,
+          0.2240000069141388
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 0.9559999704360962,
+        "giro": [
+          0.0,
+          0.0,
+          130.35699462890625
+        ],
+        "id": "p182",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          -2.61899995803833,
+          -40.36899948120117,
+          0.10300000011920929
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 0.972000002861023,
+        "giro": [
+          0.0,
+          0.0,
+          328.24200439453125
+        ],
+        "id": "p183",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          -36.64799880981445,
+          -28.658000946044922,
+          0.020999999716877937
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 0.9390000104904175,
+        "giro": [
+          0.0,
+          0.0,
+          284.97198486328125
+        ],
+        "id": "p184",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          -32.150001525878906,
+          53.224998474121094,
+          -0.11699999868869781
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 1.0269999504089355,
+        "giro": [
+          0.0,
+          0.0,
+          176.16099548339844
+        ],
+        "id": "p185",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          -31.481000900268555,
+          -17.058000564575195,
+          0.0989999994635582
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 0.8809999823570251,
+        "giro": [
+          0.0,
+          0.0,
+          95.02300262451172
+        ],
+        "id": "p186",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          53.22800064086914,
+          37.689998626708984,
+          0.20600000023841858
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 1.0529999732971191,
+        "giro": [
+          0.0,
+          0.0,
+          29.26300048828125
+        ],
+        "id": "p187",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          -21.04199981689453,
+          22.273000717163086,
+          0.27000001072883606
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 0.9670000076293945,
+        "giro": [
+          0.0,
+          0.0,
+          41.00199890136719
+        ],
+        "id": "p188",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          -36.15700149536133,
+          6.538000106811523,
+          0.5149999856948853
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.0290000438690186,
+        "giro": [
+          0.0,
+          0.0,
+          29.72100067138672
+        ],
+        "id": "p189",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          -27.32699966430664,
+          28.009000778198242,
+          0.15800000727176666
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 1.1119999885559082,
+        "giro": [
+          0.0,
+          0.0,
+          216.80599975585938
+        ],
+        "id": "p190",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          -52.60499954223633,
+          -18.882999420166016,
+          0.19599999487400055
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 1.003000020980835,
+        "giro": [
+          0.0,
+          0.0,
+          11.711999893188477
+        ],
+        "id": "p191",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          -48.08599853515625,
+          -41.59199905395508,
+          0.1809999942779541
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 0.9319999814033508,
+        "giro": [
+          0.0,
+          0.0,
+          130.91299438476562
+        ],
+        "id": "p192",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          -54.888999938964844,
+          -45.40399932861328,
+          0.22300000488758087
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 0.9049999713897705,
+        "giro": [
+          0.0,
+          0.0,
+          153.6699981689453
+        ],
+        "id": "p193",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          31.707000732421875,
+          19.68400001525879,
+          0.2529999911785126
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.0820000171661377,
+        "giro": [
+          0.0,
+          0.0,
+          264.1470031738281
+        ],
+        "id": "p194",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          50.849998474121094,
+          28.47800064086914,
+          0.23000000417232513
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 0.9779999852180481,
+        "giro": [
+          0.0,
+          0.0,
+          299.23199462890625
+        ],
+        "id": "p195",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          25.861000061035156,
+          -32.58700180053711,
+          0.10400000214576721
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 0.9990000128746033,
+        "giro": [
+          0.0,
+          0.0,
+          3.6649999618530273
+        ],
+        "id": "p196",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          -31.774999618530273,
+          -39.58000183105469,
+          0.06400000303983688
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 0.9810000061988831,
+        "giro": [
+          0.0,
+          0.0,
+          106.06300354003906
+        ],
+        "id": "p197",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          -51.12099838256836,
+          -51.560001373291016,
+          0.17299999296665192
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 1.1200000047683716,
+        "giro": [
+          0.0,
+          0.0,
+          257.5710144042969
+        ],
+        "id": "p198",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          -12.281000137329102,
+          20.448999404907227,
+          0.26100000739097595
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 0.9089999794960022,
+        "giro": [
+          0.0,
+          0.0,
+          319.7409973144531
+        ],
+        "id": "p199",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          -9.755000114440918,
+          -52.27000045776367,
+          -0.009999999776482582
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/fern-plant-1559b8.glb",
+        "colecao": "Natureza",
+        "escala": 0.9929999709129333,
+        "giro": [
+          0.0,
+          0.0,
+          152.15199279785156
+        ],
+        "id": "p200",
+        "modelo": "fern-plant-1559b8",
+        "nome": "Jardins",
+        "pos": [
+          -10.729999542236328,
+          36.50899887084961,
+          -0.032999999821186066
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/wildflower-68d3a1.glb",
+        "colecao": "Natureza",
+        "escala": 1.1109999418258667,
+        "giro": [
+          0.0,
+          0.0,
+          154.63600158691406
+        ],
+        "id": "p201",
+        "modelo": "wildflower-68d3a1",
+        "nome": "Jardins",
+        "pos": [
+          21.349000930786133,
+          14.291999816894531,
+          0.26100000739097595
+        ]
+      },
+      {
+        "arquivo": "{polyfork}/prop/round-bush-cd2ac0.glb",
+        "colecao": "Natureza",
+        "escala": 0.9990000128746033,
+        "giro": [
+          0.0,
+          0.0,
+          214.6269989013672
+        ],
+        "id": "p202",
+        "modelo": "round-bush-cd2ac0",
+        "nome": "Jardins",
+        "pos": [
+          -32.84199905395508,
+          -50.65599822998047,
+          0.2150000035762787
+        ]
+      }
+    ]
+  },
+  "nome": "Rua do bairro",
+  "notas": "Cena de exemplo: uma rua de bairro com casas, carros e postes. Veja a aba Direção (plano 001: Gravar vídeo).",
+  "planos": [
+    {
+      "camera": {
+        "chaves": [
+          {
+            "alvo": [
+              -20.0,
+              2.0,
+              1.5
+            ],
+            "pos": [
+              -55.0,
+              -9.0,
+              2.200000047683716
+            ],
+            "t": 0.0
+          },
+          {
+            "alvo": [
+              30.0,
+              4.0,
+              1.5
+            ],
+            "pos": [
+              -5.0,
+              -9.0,
+              2.200000047683716
+            ],
+            "t": 8.0
+          }
+        ],
+        "lente": 32.0
+      },
+      "id": "001",
+      "o_que_acontece": "",
+      "segundos": 8.0,
+      "titulo": "Passeio pela rua"
+    }
+  ],
+  "unidades": "metro",
+  "versao": 1
+}

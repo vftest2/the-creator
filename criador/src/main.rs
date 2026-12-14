@@ -1,6 +1,7 @@
 //! Criador de Cena 3D — fase 1: janela 3D, catálogo, modo construção e servidor MCP para a IA.
 
 mod ambiente;
+mod portatil;
 mod areas;
 mod arvore;
 mod modelar_ui;
@@ -64,6 +65,7 @@ use mundo::RevisaoVista;
 
 fn main() {
     let mut config = Config::carregar();
+    portatil::definir(&config);
     let catalogo = Catalogo::carregar_com(&config);
     let mut registro = Registro::default();
     registro.add(format!("Catálogo: {} modelos, {} kits", catalogo.itens.len(), catalogo.kits.len()));
@@ -204,6 +206,9 @@ fn main() {
         .run();
 }
 
+/// A cena de exemplo que abre na primeira vez (em demo/cenas).
+const EXEMPLO_INICIAL: &str = "vale-do-lago";
+
 fn abrir_inicial(config: &mut Config, registro: &mut Registro) -> Doc {
     let _ = std::fs::create_dir_all(&config.pasta_cenas);
     if !config.cena_inicial.is_empty() {
@@ -214,6 +219,37 @@ fn abrir_inicial(config: &mut Config, registro: &mut Registro) -> Doc {
                 return Doc::novo(c, caminho);
             }
             Err(e) => registro.add(e),
+        }
+    }
+    // primeira vez: abre uma cópia da cena de exemplo (quem chega vê algo pronto, não uma tela vazia)
+    let exemplo = config::raiz().join("demo").join("cenas").join(format!("{EXEMPLO_INICIAL}.cena"));
+    if let Ok(mut c) = Cena::ler(&exemplo) {
+        // o terreno da cópia vai para meus-modelos/terrenos (esculpir não mexe nos arquivos de demo/)
+        if let Some(destino) = config.pastas_meus_modelos.first().map(|p| PathBuf::from(p).join("terrenos")) {
+            let _ = std::fs::create_dir_all(&destino);
+            for p in c.mundo.pecas.iter_mut().filter(|p| p.extra.contains_key("terreno")) {
+                let origem = PathBuf::from(&p.arquivo);
+                let Some(pasta) = origem.parent().map(PathBuf::from) else { continue };
+                let alturas = p.extra["terreno"].get("alturas").and_then(|v| v.as_str()).unwrap_or("").to_string();
+                let mut ok = origem.file_name().is_some_and(|n| std::fs::copy(&origem, destino.join(n)).is_ok());
+                if !alturas.is_empty() {
+                    ok &= std::fs::copy(pasta.join(&alturas), destino.join(&alturas)).is_ok();
+                }
+                if ok {
+                    p.arquivo = destino.join(origem.file_name().unwrap()).display().to_string();
+                }
+            }
+        }
+        let mut caminho = PathBuf::from(&config.pasta_cenas).join(format!("{EXEMPLO_INICIAL}.cena"));
+        if caminho.exists() {
+            caminho = ui::proximo_caminho_livre(&config.pasta_cenas);
+        }
+        let mut doc = Doc::novo(c, caminho.clone());
+        if doc.salvar().is_ok() {
+            config.cena_inicial = caminho.display().to_string();
+            let _ = config.salvar();
+            registro.add(format!("Cena de exemplo aberta (uma cópia): {}", caminho.display()));
+            return doc;
         }
     }
     let caminho = ui::proximo_caminho_livre(&config.pasta_cenas);

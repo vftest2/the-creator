@@ -66,12 +66,20 @@ Windows; other systems are untested.
 
 ## Run
 
+**Without compiling (Windows):** download `CriadorDeCena3D-<version>-windows-x64.zip` from the
+[Releases](../../releases) page, unzip it anywhere and double-click `CriadorDeCena3D.exe`. The first run opens a copy
+of an example scene (a valley with a lake, a road, a cabin and a campsite) built only from the demo models that come
+in the zip, so there is something to look at and change right away.
+
+**From source:**
+
 ```sh
 cd criador
 cargo run
 ```
 
-The first build takes several minutes because it compiles Bevy.
+The first build takes several minutes because it compiles Bevy. To build the Release zip yourself:
+`powershell -ExecutionPolicy Bypass -File scripts\empacotar.ps1` (it writes `dist\CriadorDeCena3D-<version>-windows-x64.zip`).
 
 On first run the program writes `criador/config.json` with default folders inside this repository. Edit it to
 point at your Blender executable (`blender_exe`) and at your model folders. To keep data somewhere else, set the
@@ -79,8 +87,13 @@ point at your Blender executable (`blender_exe`) and at your model folders. To k
 
 ### Models
 
-No 3D models are included in this repository. The scenes in the pictures and GIFs above use free models from the
-projects below; go there to get them.
+A small **demo pack** is included in `demo/`: 53 low-poly Polyfork models (trees, rocks, houses, cars, street and
+campsite props, two animals; 7 MB, CC BY 4.0, credits in `demo/CREDITOS.md`) and two example scenes,
+`demo/cenas/vale-do-lago.cena` and `demo/cenas/rua-do-bairro.cena`. When the full Polyfork pack is not in
+`modelos/polyfork/`, the program uses the demo pack, so a fresh clone opens with a working catalogue. The example
+scenes also open with the full pack, because the models keep the same names and folders.
+
+For more, the scenes in the pictures and GIFs above use free models from the projects below; go there to get them.
 
 | Source | What it has | Licence | Where it goes |
 |---|---|---|---|
@@ -127,8 +140,12 @@ Any MCP client that speaks HTTP can connect. The server only accepts connections
 Early and changing quickly. The `.cena` format is versioned, but it may still change between versions. There is
 no automated test suite beyond a few unit tests, and no packaged release yet.
 
-Known limitation: a `.cena` file stores the full path of each model on the disk where it was made, so scenes do
-not yet open on another computer. For that reason the library of ready-made scenes is not in the repository.
+Scenes are portable: a `.cena` file stores model, character and sound paths relative to known folders
+(`{meus-modelos}/terrenos/x.glb`, `{polyfork}/prop/tree.glb`, `{projeto}/...`), and each computer resolves those
+names through its own `config.json`. Older scenes with full paths (`D:\...`) still open, and The Creator repairs
+paths whose file is missing by looking for the same folder name on this computer. A scene still needs the models it
+uses: the example scenes in `demo/cenas/` use only the demo pack; the larger library of ready-made scenes needs the
+full Polyfork pack and is not in the repository yet.
 
 ## Contributing
 

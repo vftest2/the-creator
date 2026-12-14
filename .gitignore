@@ -15,13 +15,13 @@ saida-*/
 exportar-unreal/
 
 # Personal content: scenes, models, characters, downloaded asset packs
-cenas/
-meus-modelos/
-personagens-prontos/
-modelos/
-kits/
+/cenas/
+/meus-modelos/
+/personagens-prontos/
+/modelos/
+/kits/
 exemplos-fotos/
-cenarios/
+/cenarios/
 PLANO.md
 
 # Local copies of other projects (not part of this repository)
@@ -31,3 +31,4 @@ sand3d-main.zip
 
 # Earlier local git history of criador/
 criador/.git-antigo/
+dist/
