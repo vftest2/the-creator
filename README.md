@@ -7,7 +7,13 @@ You place pieces on a grid, the way you would in a house-building game. An AI as
 photos of the result to check its own work. When the scene is ready, it goes to Blender for rendering or to
 Unreal Engine as a level.
 
-![One of the ready-made scenes, an alpine ski village built from Polyfork models](docs/cenario-exemplo.png)
+![The Criador window: the catalogue on the left, the scene in the middle, the pieces in the scene on the right](docs/criador-janela.png)
+
+| | |
+|---|---|
+| ![A forest road at night in the rain, with a street lamp](docs/noite-de-chuva.png) | ![A wizard's tower on a floating island](docs/torre-do-mago.png) |
+
+![The same storm, as seen in the Criador and as rendered in Blender](docs/tempestade-criador-e-blender.png)
 
 > The interface and the user guide are in Brazilian Portuguese. Help with an English translation is welcome.
 
