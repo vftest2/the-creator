@@ -78,11 +78,18 @@ point at your Blender executable (`blender_exe`) and at your model folders. To k
 
 ### Models
 
-No 3D models are included. Two ways to get some:
+No 3D models are included in this repository. The scenes in the pictures and GIFs above use free models from the
+projects below; go there to get them.
 
-- Put your own GLB or glTF files in `meus-modelos/`. They appear in the **Meus** tab.
-- Download the free low-poly models from [Polyfork](https://polyfork.dev) (CC BY 4.0) into `modelos/polyfork/`,
-  with the catalogue index at `modelos/polyfork-catalog/catalog.json`.
+| Source | What it has | Licence | Where it goes |
+|---|---|---|---|
+| [Polyfork](https://polyfork.dev) ([catalogue on GitHub](https://github.com/lucas-martinic/polyfork-catalog)) | About 4,000 low-poly GLB models (buildings, props, vehicles, characters, animals, terrain) and 41 themed kits | [CC BY 4.0](https://polyfork.dev/licensing) | Models in `modelos/polyfork/`, the index at `modelos/polyfork-catalog/catalog.json` |
+| [3D New Era AI](https://github.com/leandrodaf/3d-new-era-ai) | Furniture generated from code: chairs, tables, sofas, shelves and more | MIT or Apache 2.0 | Any folder inside `meus-modelos/` |
+
+- Put any other GLB or glTF files of your own in `meus-modelos/`. They appear in the **Meus** tab.
+- The ready-made Polyfork kits can be downloaded and assembled into scenes with
+  `python conversores/kits_prontos.py baixar`, then `converter` and `cores` (see `LEIA-ME.md`).
+- Please keep the credits each source asks for when you publish work made with their models.
 
 For the Polyfork JavaScript models, install the converter dependency once:
 
