@@ -15,6 +15,15 @@ Unreal Engine as a level.
 
 ![The same storm, as seen in the Criador and as rendered in Blender](docs/tempestade-criador-e-blender.png)
 
+### In motion
+
+| | | |
+|---|---|---|
+| ![A car braking and reversing in the rain, splashing through a puddle](docs/carro-na-chuva.gif) | ![A walk through a corn field, a wheat field and flowers](docs/campos.gif) | ![A car driving down a country road while the grass moves in the wind](docs/estrada-com-vento.gif) |
+| Rain, puddles and a car that brakes and reverses | Ground areas: corn, wheat and flowers | Driving along a road, with wind in the grass |
+
+![Different trees swaying in a strong wind](docs/vento-nas-arvores.gif)
+
 > The interface and the user guide are in Brazilian Portuguese. Help with an English translation is welcome.
 
 ## Why
