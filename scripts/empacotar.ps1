@@ -3,7 +3,7 @@
 #
 #   powershell -ExecutionPolicy Bypass -File scripts\empacotar.ps1
 #
-# Compila com `cargo build --release` (se o executável ainda não existir ou estiver velho) e grava
+# Compila com `cargo build --release` e grava
 # dist\CriadorDeCena3D-<versão>-windows-x64.zip. Nada é publicado: subir o zip na Release é com você.
 
 $ErrorActionPreference = 'Stop'
@@ -14,18 +14,16 @@ $versao = (Select-String -Path 'criador\Cargo.toml' -Pattern '^version\s*=\s*"([
 $nome = "CriadorDeCena3D-$versao-windows-x64"
 $exe = 'criador\target\release\criador_cena.exe'
 
-# compila se faltar o executável ou se algum código for mais novo que ele
-$velho = -not (Test-Path $exe)
-if (-not $velho) {
-    $quando = (Get-Item $exe).LastWriteTime
-    $velho = @(Get-ChildItem 'criador\src' -Recurse -File | Where-Object { $_.LastWriteTime -gt $quando }).Count -gt 0
-}
-if ($velho) {
-    Push-Location criador
-    cargo build --release
-    if ($LASTEXITCODE -ne 0) { throw 'a compilação falhou' }
-    Pop-Location
-}
+# compila sempre (sem mudanças, o cargo termina em segundos). crt-static embute o VCRUNTIME140.dll, que não vem em
+# todo Windows: sem isso o programa não abre num computador que não tenha o Visual C++ instalado
+$antes = $env:RUSTFLAGS
+$env:RUSTFLAGS = '-C target-feature=+crt-static'
+Push-Location criador
+cargo build --release
+$codigo = $LASTEXITCODE
+Pop-Location
+$env:RUSTFLAGS = $antes
+if ($codigo -ne 0) { throw 'a compilação falhou' }
 
 $saida = Join-Path $raiz "dist\$nome"
 if (Test-Path $saida) { Remove-Item $saida -Recurse -Force }
